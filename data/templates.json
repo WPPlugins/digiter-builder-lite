@@ -1,0 +1,336 @@
+[
+  {
+    "id": "review",
+    "name": "Technology review",
+    "tag": "LITE",
+    "description": "Specifications, testing notes, comparison and a balanced verdict.",
+    "tone": "sky",
+    "nodes": [
+      {
+        "id": "n19",
+        "type": "hero",
+        "props": {
+          "layout": "split"
+        },
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Article headline",
+          "required": [
+            "title"
+          ]
+        }
+      },
+      {
+        "id": "n20",
+        "type": "facts",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Key facts",
+          "required": []
+        }
+      },
+      {
+        "id": "n21",
+        "type": "text",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Rich text",
+          "required": [
+            "content"
+          ]
+        }
+      },
+      {
+        "id": "n22",
+        "type": "table",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Comparison table",
+          "required": []
+        }
+      },
+      {
+        "id": "n23",
+        "type": "gallery",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Photo gallery",
+          "required": []
+        }
+      },
+      {
+        "id": "n24",
+        "type": "review",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Review verdict",
+          "required": []
+        }
+      },
+      {
+        "id": "n25",
+        "type": "sources",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Sources & corrections",
+          "required": []
+        }
+      }
+    ],
+    "family": "article",
+    "docType": "post",
+    "settings": {
+      "tone": "sky",
+      "font": "editorial",
+      "width": 1120,
+      "canvas": true,
+      "pattern": "review",
+      "skin": "classic",
+      "palette": "sky"
+    }
+  },
+  {
+    "id": "interview",
+    "name": "Interview",
+    "tag": "LITE",
+    "description": "An introduction, prominent quote and neatly separated questions.",
+    "tone": "mint",
+    "nodes": [
+      {
+        "id": "n26",
+        "type": "hero",
+        "props": {
+          "layout": "center"
+        },
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Article headline",
+          "required": [
+            "title"
+          ]
+        }
+      },
+      {
+        "id": "n27",
+        "type": "text",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Rich text",
+          "required": [
+            "content"
+          ]
+        }
+      },
+      {
+        "id": "n28",
+        "type": "quote",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Pull quote",
+          "required": []
+        }
+      },
+      {
+        "id": "n29",
+        "type": "accordion",
+        "props": {
+          "items": [
+            {
+              "title": "Your first question",
+              "content": ""
+            },
+            {
+              "title": "Your second question",
+              "content": ""
+            },
+            {
+              "title": "Your third question",
+              "content": ""
+            }
+          ]
+        },
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "FAQ / accordion",
+          "required": []
+        }
+      },
+      {
+        "id": "n30",
+        "type": "author",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Author card",
+          "required": []
+        }
+      },
+      {
+        "id": "n31",
+        "type": "sources",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Sources & corrections",
+          "required": []
+        }
+      }
+    ],
+    "family": "article",
+    "docType": "post",
+    "settings": {
+      "tone": "mint",
+      "font": "editorial",
+      "width": 1120,
+      "canvas": true,
+      "pattern": "interview",
+      "skin": "classic",
+      "palette": "mint"
+    }
+  },
+  {
+    "id": "photo",
+    "name": "Photo story",
+    "tag": "LITE",
+    "description": "A cover opening, captions, a photo grid and short story sections.",
+    "tone": "ink",
+    "nodes": [
+      {
+        "id": "n41",
+        "type": "hero",
+        "props": {
+          "layout": "cover"
+        },
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Article headline",
+          "required": [
+            "title"
+          ]
+        }
+      },
+      {
+        "id": "n42",
+        "type": "text",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Rich text",
+          "required": [
+            "content"
+          ]
+        }
+      },
+      {
+        "id": "n43",
+        "type": "gallery",
+        "props": {
+          "columns": "2"
+        },
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Photo gallery",
+          "required": []
+        }
+      },
+      {
+        "id": "n44",
+        "type": "quote",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Pull quote",
+          "required": []
+        }
+      },
+      {
+        "id": "n45",
+        "type": "image",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Image",
+          "required": []
+        }
+      },
+      {
+        "id": "n46",
+        "type": "text",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Rich text",
+          "required": []
+        }
+      },
+      {
+        "id": "n47",
+        "type": "sources",
+        "props": {},
+        "style": {},
+        "children": [],
+        "slot": {
+          "label": "Sources & corrections",
+          "required": []
+        }
+      }
+    ],
+    "family": "article",
+    "docType": "post",
+    "settings": {
+      "tone": "ink",
+      "font": "editorial",
+      "width": 1120,
+      "canvas": true,
+      "pattern": "photo",
+      "skin": "classic",
+      "palette": "sky"
+    }
+  },
+  {
+    "id": "blank",
+    "name": "Blank canvas",
+    "tag": "LITE",
+    "description": "Build your own layout from the module library.",
+    "tone": "sky",
+    "nodes": [],
+    "family": "blank",
+    "docType": "page",
+    "settings": {
+      "tone": "sky",
+      "font": "editorial",
+      "width": 1120,
+      "canvas": true,
+      "pattern": "blank",
+      "skin": "classic",
+      "palette": "sky"
+    }
+  }
+]

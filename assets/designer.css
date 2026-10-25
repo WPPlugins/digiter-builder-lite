@@ -1,0 +1,67 @@
+/* Editor-only canvas controls. This file is never enqueued on a public page. */
+.dbs-canvas-ui{position:fixed;inset:0;pointer-events:none;z-index:2147482000;font:12px/1.3 system-ui,sans-serif;color:#fff}
+.dbs-canvas-ui[hidden],.dbs-drop-marker[hidden]{display:none!important}
+/* Reserve room for the first card's controls while editing, including mobile. */
+.dbs-edit-preview .dbs-designer-area{padding-top:max(44px,clamp(20px,4vw,64px))}
+.dbs-canvas-toolbar{position:fixed;display:flex;align-items:center;gap:1px;max-width:calc(100vw - 8px);background:#245fb0;border:1px solid #1a529e;border-radius:6px;box-shadow:0 3px 15px #173f7433;pointer-events:auto;white-space:nowrap;min-height:30px;overflow:hidden}
+.dbs-canvas-toolbar button{margin:0;border:0;border-radius:0;background:transparent;color:#fff;padding:6px 8px;min-height:29px;font:11px/1.3 system-ui;cursor:pointer;max-width:125px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dbs-canvas-toolbar button:hover,.dbs-canvas-toolbar button:focus-visible{background:#154682;color:#fff;outline:2px solid #b3dcff;outline-offset:-2px}
+.dbs-canvas-toolbar .dbs-move-grip{cursor:grab;font-size:19px;padding:2px 8px;touch-action:none}
+.dbs-canvas-toolbar [data-dbs-settings]{font-size:18px;min-width:32px;padding:2px 7px}
+.dbs-column-resize{position:fixed;pointer-events:auto;width:16px;min-width:16px;border:0;background:linear-gradient(90deg,transparent 6px,#4b8de4 6px,#4b8de4 9px,transparent 9px);color:#fff;border-radius:0;padding:0;cursor:col-resize;touch-action:none;font:18px system-ui}
+.dbs-column-resize:hover,.dbs-column-resize:focus{background:#4b8de4aa;outline:1px solid #245fb0}
+.dbs-spacing-handle,.dbs-padding-handle{position:fixed;pointer-events:auto;margin:0;background:#dcf2e6;border:1px solid #77b695;color:#28553e;border-radius:4px;padding:3px 8px;font:10px/1.4 system-ui;cursor:ns-resize;touch-action:none;white-space:nowrap}
+.dbs-padding-handle{background:#fff3d3;border-color:#d6ad50;color:#71521b;font-size:9px;opacity:.9}
+.dbs-drop-marker{position:fixed;pointer-events:none!important;z-index:2147482100;border:2px solid #267aef;background:#3c88f21a;font-size:0;box-sizing:border-box;min-height:3px;min-width:3px}
+.dbs-drop-marker::after{content:attr(data-label);position:absolute;top:-24px;left:5px;background:#1766cb;border:1px solid #fff;color:#fff;padding:4px 8px;border-radius:4px;white-space:nowrap;font:11px/1.3 system-ui}
+.dbs-drop-marker[data-where=before],.dbs-drop-marker[data-where=after],.dbs-drop-marker[data-where=append]{border:0;background:#267aef}
+.dbs-edit-preview .dbs-module-column{min-height:90px;outline-offset:-1px}
+.dbs-edit-preview .dbs-column-body{min-height:90px}
+.dbs-edit-preview .dbs-row-columns{min-height:100px}
+.dbs-edit-preview .dbs-column-body>.dbs-placeholder{min-height:90px;display:flex;align-items:center;justify-content:center;flex:1;border:1px dashed #a6bfdf;background:#f1f7ff;color:#7090b6;padding:14px;font:12px/1.5 system-ui}
+.dbs-empty-canvas{min-height:260px;display:flex;align-items:center;justify-content:center;border:2px dashed #b3c9e6;background:#f5f9ff;color:#6485ae;padding:30px;font:15px/1.6 system-ui;text-align:center}
+.dbs-edit-preview .dbs-inline-active{cursor:text!important;outline:2px solid #b596ed!important;outline-offset:4px;min-height:1.5em;white-space:pre-wrap}
+.dbs-edit-preview .dbs-inline-active:empty::before{content:'…';color:#b5bdca}
+.dbs-edit-preview .dbs-slot-label{display:block;position:relative;width:fit-content;max-width:100%;background:#e4efff;color:#245ca0;padding:4px 9px;border-radius:5px;font:650 10px/1.4 system-ui;margin:0 0 8px;pointer-events:none}
+.dbs-edit-preview .dbs-placeholder{border:1px dashed #91accf;background:linear-gradient(135deg,#e4eefb,#f5f8fe);color:#355e8c;border-radius:8px;padding:24px;font:13px/1.6 system-ui;text-align:center}
+.dbs-edit-preview .dbs-hero>.dbs-placeholder,.dbs-edit-preview .dbs-story>.dbs-placeholder,.dbs-edit-preview .dbs-module-image>.dbs-placeholder{min-height:160px;display:grid;place-items:center;background:linear-gradient(135deg,var(--dbs-palette-a,#dfefff),var(--dbs-palette-b,#daf7ed));color:#294b68;border:1px dashed var(--dbs-palette-line,#aacddd)}
+.dbs-fill-mode [data-dbs-node]{cursor:pointer!important}.dbs-fill-mode .dbs-module-section>.dbs-slot-label,.dbs-fill-mode .dbs-module-column>.dbs-slot-label{display:none}.dbs-fill-mode .dbs-selected>.dbs-slot-label{background:#cfe4ff;color:#1c4d8a}.dbs-edit-preview .dbs-publication-name .dbs-placeholder{font-size:26px;min-width:220px}
+
+.dbs-edit-preview [data-dbs-image-drop]{cursor:pointer;position:relative}
+.dbs-edit-preview .dbs-image-placeholder{min-height:160px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:7px;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease}
+.dbs-edit-preview .dbs-image-placeholder strong{font:650 13px/1.35 system-ui}
+.dbs-edit-preview .dbs-image-placeholder small{font:11px/1.4 system-ui;color:#6c87a5}
+.dbs-edit-preview .dbs-image-drop-active{outline:3px solid #2f7de1!important;outline-offset:3px!important;box-shadow:0 0 0 6px #2f7de122!important;background:#eaf4ff!important}
+
+/* The visible remove control is 14px (half of 28px); keep a 28px click target. */
+.dbs-canvas-toolbar .dbs-canvas-x-control{
+  position:relative;
+  box-sizing:border-box;
+  width:28px!important;
+  height:28px!important;
+  min-width:28px!important;
+  min-height:28px!important;
+  max-width:28px!important;
+  margin:1px 4px!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:50%!important;
+  background:transparent!important;
+  color:#fff!important;
+  display:grid!important;
+  place-items:center!important;
+  overflow:visible!important;
+}
+.dbs-canvas-toolbar .dbs-canvas-x-control::before{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;box-sizing:border-box;border:1px solid #ffffff8f;border-radius:50%;background:#c72d3d;pointer-events:none}
+.dbs-canvas-toolbar .dbs-canvas-x-control svg{position:relative;width:7px;height:7px;display:block;margin:0;pointer-events:none}
+.dbs-canvas-toolbar .dbs-canvas-x-control:hover,
+.dbs-canvas-toolbar .dbs-canvas-x-control:focus-visible{background:transparent!important;color:#fff!important;outline:2px solid #b3dcff!important;outline-offset:-2px!important}
+.dbs-canvas-toolbar .dbs-canvas-x-control:hover::before,
+.dbs-canvas-toolbar .dbs-canvas-x-control:focus-visible::before{background:#a91d2d;border-color:#fff}
+
+/* 1.5.4: controls stay above padding/resize handles, independent of theme buttons. */
+.dbs-canvas-ui .dbs-canvas-toolbar{z-index:3;isolation:isolate;overflow-x:auto;scrollbar-width:thin}
+.dbs-canvas-ui .dbs-canvas-toolbar button{pointer-events:auto!important;position:relative;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;box-sizing:border-box;transform:none;animation:none;letter-spacing:normal;text-transform:none}
+.dbs-canvas-ui .dbs-column-resize,.dbs-canvas-ui .dbs-spacing-handle,.dbs-canvas-ui .dbs-padding-handle{z-index:1}
+.dbs-edit-preview .dbs-image-uploading{position:relative;cursor:progress!important;outline:2px solid #2f7de1!important}
+.dbs-edit-preview .dbs-image-uploading::after{content:attr(data-dbs-upload-label);position:absolute;inset:0;z-index:4;display:flex;align-items:center;justify-content:center;padding:14px;box-sizing:border-box;background:#edf5fff0;color:#194b80;font:600 13px/1.5 system-ui;pointer-events:none;text-align:center}

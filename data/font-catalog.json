@@ -1,0 +1,825 @@
+{
+  "version": 1,
+  "source": "Google Fonts starter index; full catalogue is refreshed from the provider on request",
+  "families": [
+    {
+      "id": "gf-5fa693e7f5df",
+      "name": "Abril Fatface",
+      "category": "display"
+    },
+    {
+      "id": "gf-385a74d5e726",
+      "name": "Albert Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-b740a10f7944",
+      "name": "Alegreya",
+      "category": "serif"
+    },
+    {
+      "id": "gf-c6960f505b15",
+      "name": "Alfa Slab One",
+      "category": "display"
+    },
+    {
+      "id": "gf-486a938f3311",
+      "name": "Allura",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-22341ba55c09",
+      "name": "Amatic SC",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-90ece0b5d76e",
+      "name": "Anonymous Pro",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-42972c1b3e85",
+      "name": "Anton",
+      "category": "display"
+    },
+    {
+      "id": "gf-75d6b4579e1d",
+      "name": "Archivo",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-e6b7f073975d",
+      "name": "Arvo",
+      "category": "serif"
+    },
+    {
+      "id": "gf-b67b55d16550",
+      "name": "Asap",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-391e40515277",
+      "name": "Assistant",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-ba2f4e996473",
+      "name": "Audiowide",
+      "category": "display"
+    },
+    {
+      "id": "gf-92168e365c93",
+      "name": "Azeret Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-e365204dd59d",
+      "name": "Bad Script",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-ee822d907eae",
+      "name": "Baloo 2",
+      "category": "display"
+    },
+    {
+      "id": "gf-f88645b73e05",
+      "name": "Barlow",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-81137e30adc8",
+      "name": "Bebas Neue",
+      "category": "display"
+    },
+    {
+      "id": "gf-bb75e38c4310",
+      "name": "Bitter",
+      "category": "serif"
+    },
+    {
+      "id": "gf-e60fe5af3ad7",
+      "name": "Black Ops One",
+      "category": "display"
+    },
+    {
+      "id": "gf-c6eb24c923ba",
+      "name": "Bodoni Moda",
+      "category": "serif"
+    },
+    {
+      "id": "gf-965f4066d43b",
+      "name": "Bowlby One SC",
+      "category": "display"
+    },
+    {
+      "id": "gf-d29b6e9cb441",
+      "name": "Bungee",
+      "category": "display"
+    },
+    {
+      "id": "gf-00b75067f1cc",
+      "name": "Bungee Inline",
+      "category": "display"
+    },
+    {
+      "id": "gf-8f6afd9102a9",
+      "name": "Bungee Shade",
+      "category": "display"
+    },
+    {
+      "id": "gf-dfab94fc4a58",
+      "name": "Cabin",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-6f1fd5024558",
+      "name": "Cardo",
+      "category": "serif"
+    },
+    {
+      "id": "gf-919f7d779b71",
+      "name": "Catamaran",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-863b9343fac4",
+      "name": "Caveat",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-ca7b344776d1",
+      "name": "Chakra Petch",
+      "category": "display"
+    },
+    {
+      "id": "gf-57023ff4b52e",
+      "name": "Changa One",
+      "category": "display"
+    },
+    {
+      "id": "gf-1cc364db0d2c",
+      "name": "Cinzel",
+      "category": "serif"
+    },
+    {
+      "id": "gf-1aeae1cfe467",
+      "name": "Commissioner",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-acf8947c6c89",
+      "name": "Concert One",
+      "category": "display"
+    },
+    {
+      "id": "gf-45823eaac0c8",
+      "name": "Cookie",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-95e7d401e6bc",
+      "name": "Cormorant Garamond",
+      "category": "serif"
+    },
+    {
+      "id": "gf-0b0fec8700d4",
+      "name": "Courgette",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-ac641735e745",
+      "name": "Cousine",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-d54dea241034",
+      "name": "Crimson Pro",
+      "category": "serif"
+    },
+    {
+      "id": "gf-805fe1a16b37",
+      "name": "Crimson Text",
+      "category": "serif"
+    },
+    {
+      "id": "gf-85ca29a24d1c",
+      "name": "Cutive Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-c7aaf853a20b",
+      "name": "Dancing Script",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-55b5e0d4b58d",
+      "name": "DM Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-9108fbd9a5a5",
+      "name": "DM Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-8dd1f571449e",
+      "name": "DM Serif Display",
+      "category": "serif"
+    },
+    {
+      "id": "gf-88c042a9ebca",
+      "name": "DM Serif Text",
+      "category": "serif"
+    },
+    {
+      "id": "gf-142a63554613",
+      "name": "Dosis",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-f815d4136d98",
+      "name": "EB Garamond",
+      "category": "serif"
+    },
+    {
+      "id": "gf-bd3174298b86",
+      "name": "Encode Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-eee1ef5373ee",
+      "name": "Exo 2",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-f1f3348a9d39",
+      "name": "Fira Code",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-98d230774b84",
+      "name": "Fira Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-9cc6f1d9a33a",
+      "name": "Fira Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-44bfdc9744f4",
+      "name": "Fjalla One",
+      "category": "display"
+    },
+    {
+      "id": "gf-b8eeae90c943",
+      "name": "Fraunces",
+      "category": "serif"
+    },
+    {
+      "id": "gf-ac329c7edb54",
+      "name": "Fredoka",
+      "category": "display"
+    },
+    {
+      "id": "gf-115b74086d1b",
+      "name": "Gelasio",
+      "category": "serif"
+    },
+    {
+      "id": "gf-fea7ffe42fb9",
+      "name": "Gloria Hallelujah",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-10c6fa951d02",
+      "name": "Great Vibes",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-9b1d7616bb73",
+      "name": "Handlee",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-c11aa8a75e9b",
+      "name": "Heebo",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-ee788727f152",
+      "name": "Hind",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-a286d15b21dd",
+      "name": "IBM Plex Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-f40a9b2e827f",
+      "name": "IBM Plex Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-b785e24c24e1",
+      "name": "Inconsolata",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-e9bdb65e9e3f",
+      "name": "Indie Flower",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-efda7bd16467",
+      "name": "Instrument Serif",
+      "category": "serif"
+    },
+    {
+      "id": "gf-30a4a5bca8f4",
+      "name": "Inter",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-22c971284f12",
+      "name": "JetBrains Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-cebef4a02162",
+      "name": "Josefin Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-c3d23743f7a4",
+      "name": "Jost",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-115c9184729b",
+      "name": "Kalam",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-ee7b3de8194d",
+      "name": "Kanit",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-adce40ea2bc3",
+      "name": "Karla",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-985842ea2378",
+      "name": "Kaushan Script",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-22ab4cafea0c",
+      "name": "Lato",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-1af198a25aca",
+      "name": "Lexend",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-9437defabcbd",
+      "name": "Libre Baskerville",
+      "category": "serif"
+    },
+    {
+      "id": "gf-b13f4551e815",
+      "name": "Libre Bodoni",
+      "category": "serif"
+    },
+    {
+      "id": "gf-d8625d955a50",
+      "name": "Literata",
+      "category": "serif"
+    },
+    {
+      "id": "gf-3bc406963f13",
+      "name": "Lobster",
+      "category": "display"
+    },
+    {
+      "id": "gf-3a5d51a2c047",
+      "name": "Lora",
+      "category": "serif"
+    },
+    {
+      "id": "gf-dfdf6039b8f0",
+      "name": "Manrope",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-c70470565292",
+      "name": "Marcellus",
+      "category": "serif"
+    },
+    {
+      "id": "gf-f5f386626fda",
+      "name": "Martian Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-7e1cefaabd40",
+      "name": "Maven Pro",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-bd897f0f300d",
+      "name": "Merriweather",
+      "category": "serif"
+    },
+    {
+      "id": "gf-3a4780617e54",
+      "name": "Monoton",
+      "category": "display"
+    },
+    {
+      "id": "gf-127bcfe97660",
+      "name": "Montserrat",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-8755bb1d2639",
+      "name": "Mulish",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-0280bb7500a1",
+      "name": "Newsreader",
+      "category": "serif"
+    },
+    {
+      "id": "gf-e42550ccd0b1",
+      "name": "Noto Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-c08098074ff9",
+      "name": "Noto Sans Arabic",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-1c5acf301920",
+      "name": "Noto Sans Devanagari",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-e10e8ff7f0c4",
+      "name": "Noto Sans Hebrew",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-e65ad37825ae",
+      "name": "Noto Sans JP",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-96ad2640b188",
+      "name": "Noto Sans KR",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-21b5d8d35d65",
+      "name": "Noto Sans SC",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-61946e0cbb77",
+      "name": "Noto Sans TC",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-642752f9fadf",
+      "name": "Noto Serif",
+      "category": "serif"
+    },
+    {
+      "id": "gf-6b6c01f881cb",
+      "name": "Noto Serif Devanagari",
+      "category": "serif"
+    },
+    {
+      "id": "gf-b781a47b9b79",
+      "name": "Noto Serif JP",
+      "category": "serif"
+    },
+    {
+      "id": "gf-5aa96c55e7cd",
+      "name": "Noto Serif SC",
+      "category": "serif"
+    },
+    {
+      "id": "gf-df507d1a6f6b",
+      "name": "Nunito",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-c04dcd9a980a",
+      "name": "Nunito Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-887d99c7f8a6",
+      "name": "Onest",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-d6ffc9f92af1",
+      "name": "Open Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-5d6fd73bfdc6",
+      "name": "Orbitron",
+      "category": "display"
+    },
+    {
+      "id": "gf-b1b7b42d2fd0",
+      "name": "Oswald",
+      "category": "display"
+    },
+    {
+      "id": "gf-2fa46a9387e2",
+      "name": "Outfit",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-cbe56450b23d",
+      "name": "Overpass",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-773f4b971fdc",
+      "name": "Pacifico",
+      "category": "display"
+    },
+    {
+      "id": "gf-bd0b34758f8e",
+      "name": "Parisienne",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-48c6207fe886",
+      "name": "Patrick Hand",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-c0da4dce0083",
+      "name": "Patua One",
+      "category": "display"
+    },
+    {
+      "id": "gf-b9fa2f49b708",
+      "name": "Permanent Marker",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-630165e7ad18",
+      "name": "Playfair Display",
+      "category": "serif"
+    },
+    {
+      "id": "gf-55c5aa79268b",
+      "name": "Plus Jakarta Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-bd3edbd6ee8c",
+      "name": "Poppins",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-f8746f671a49",
+      "name": "Prata",
+      "category": "serif"
+    },
+    {
+      "id": "gf-0af5b5c81c75",
+      "name": "Press Start 2P",
+      "category": "display"
+    },
+    {
+      "id": "gf-5c39123805ff",
+      "name": "Prompt",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-bc62b09f6ac3",
+      "name": "PT Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-92c053f3f231",
+      "name": "PT Serif",
+      "category": "serif"
+    },
+    {
+      "id": "gf-628e990fc29f",
+      "name": "Public Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-77066b987efe",
+      "name": "Questrial",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-c7df4b55bf83",
+      "name": "Quicksand",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-6877922a88b1",
+      "name": "Rajdhani",
+      "category": "display"
+    },
+    {
+      "id": "gf-f39ce23d6ce5",
+      "name": "Raleway",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-7b5af34e19cb",
+      "name": "Red Hat Display",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-8b940087261d",
+      "name": "Red Hat Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-c480e45be9c2",
+      "name": "Righteous",
+      "category": "display"
+    },
+    {
+      "id": "gf-26c12a414c33",
+      "name": "Roboto",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-e7603285613d",
+      "name": "Roboto Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-1b56fa862362",
+      "name": "Roboto Slab",
+      "category": "serif"
+    },
+    {
+      "id": "gf-dba8d56375f4",
+      "name": "Rock Salt",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-f622fd9d6b30",
+      "name": "Rubik",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-48d88e0ddb32",
+      "name": "Russo One",
+      "category": "display"
+    },
+    {
+      "id": "gf-7eca3153bc09",
+      "name": "Sacramento",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-37cd70206b40",
+      "name": "Sarabun",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-dda83ed65f32",
+      "name": "Satisfy",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-f0adbb627f3f",
+      "name": "Shadows Into Light",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-acf708b3a383",
+      "name": "Share Tech Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-776ade8f23ea",
+      "name": "Silkscreen",
+      "category": "display"
+    },
+    {
+      "id": "gf-cea3a91a13d3",
+      "name": "Slabo 27px",
+      "category": "serif"
+    },
+    {
+      "id": "gf-7fccb969ebf5",
+      "name": "Sora",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-1d891cbd1d1d",
+      "name": "Source Code Pro",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-cb4b1a8de4a3",
+      "name": "Source Sans 3",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-d23566bed11b",
+      "name": "Source Serif 4",
+      "category": "serif"
+    },
+    {
+      "id": "gf-0cf7b0abb942",
+      "name": "Space Grotesk",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-12148b1f840a",
+      "name": "Space Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-4356463e3e0a",
+      "name": "Spectral",
+      "category": "serif"
+    },
+    {
+      "id": "gf-bb7a106b6400",
+      "name": "Staatliches",
+      "category": "display"
+    },
+    {
+      "id": "gf-44a41bce228d",
+      "name": "Tangerine",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-418ea4c3e01a",
+      "name": "Teko",
+      "category": "display"
+    },
+    {
+      "id": "gf-626689fd08e1",
+      "name": "Titillium Web",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-710eb4f4d7f7",
+      "name": "Ubuntu",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-279ffea8305f",
+      "name": "Ubuntu Mono",
+      "category": "monospace"
+    },
+    {
+      "id": "gf-3a54de8214de",
+      "name": "Urbanist",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-74fe71576bf5",
+      "name": "Vollkorn",
+      "category": "serif"
+    },
+    {
+      "id": "gf-7a96c7cc1147",
+      "name": "Work Sans",
+      "category": "sans-serif"
+    },
+    {
+      "id": "gf-6ac00ccc3a12",
+      "name": "Yellowtail",
+      "category": "handwriting"
+    },
+    {
+      "id": "gf-9ab07ed39c9c",
+      "name": "Zilla Slab",
+      "category": "serif"
+    },
+    {
+      "name": "Inter Tight",
+      "category": "sans-serif"
+    }
+  ]
+}

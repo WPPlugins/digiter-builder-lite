@@ -1,0 +1,78 @@
+{
+  "colors": {
+    "label": "Colours and surfaces",
+    "keys": [
+      "background",
+      "textColor",
+      "borderColor",
+      "backgroundToken",
+      "textColorToken",
+      "borderColorToken",
+      "borderWidth",
+      "radius",
+      "shadow",
+      "appearance",
+      "cardSurface"
+    ]
+  },
+  "typography": {
+    "label": "Typography",
+    "keys": [
+      "fontDesktop",
+      "fontTablet",
+      "fontMobile",
+      "typography"
+    ]
+  },
+  "spacing": {
+    "label": "Spacing and alignment",
+    "keys": [
+      "align",
+      "alignExplicit",
+      "space",
+      "customSpacing",
+      "paddingTop",
+      "paddingRight",
+      "paddingBottom",
+      "paddingLeft",
+      "marginTop",
+      "maxWidth",
+      "minHeight",
+      "layoutOverrides"
+    ]
+  },
+  "responsive": {
+    "label": "Responsive spacing",
+    "keys": [
+      "alignTablet",
+      "alignMobile",
+      "spaceTablet",
+      "spaceMobile",
+      "paddingTopTablet",
+      "paddingRightTablet",
+      "paddingBottomTablet",
+      "paddingLeftTablet",
+      "paddingTopMobile",
+      "paddingRightMobile",
+      "paddingBottomMobile",
+      "paddingLeftMobile"
+    ]
+  },
+  "buttons": {
+    "label": "Button appearance",
+    "keys": [
+      "buttonStyle"
+    ]
+  },
+  "effects": {
+    "label": "Visual effects",
+    "keys": [
+      "opacity",
+      "rotate",
+      "hover",
+      "animation",
+      "duration",
+      "delay"
+    ]
+  }
+}

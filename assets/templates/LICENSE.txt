@@ -1,0 +1,8 @@
+Original ready-template illustrations — Digiter Builder 1.8.0
+
+Copyright (c) 2026 Digiter Team.
+License: GPL-2.0-or-later, consistent with the plugin; see the root LICENSE.txt.
+
+The WebP files under art/ are original, programmatically drawn illustrations created for these starter layouts. They contain no downloaded brand logos or third-party stock photography. The files under previews/ are screenshots of this plugin rendering its own ready-template content and illustrations.
+
+Referenced product/website names are used only to describe visual inspiration and are not artwork licenses, endorsements, official partnerships or names of bundled official themes. No third-party font files are bundled with these illustrations.

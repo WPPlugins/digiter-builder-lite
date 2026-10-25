@@ -1,0 +1,3 @@
+/* Keep destructive actions legible on striped WordPress table rows. */
+.dbs-form-entries .button-link-delete{color:#a61b1b}
+.dbs-form-entries .button-link-delete:hover,.dbs-form-entries .button-link-delete:focus{color:#7f1414}

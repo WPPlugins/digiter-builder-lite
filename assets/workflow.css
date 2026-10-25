@@ -1,0 +1,30 @@
+#dbs-modal.dbs-workflow-dialog{box-sizing:border-box;width:min(640px,calc(100vw - 24px));max-width:calc(100vw - 24px);padding:24px}
+#dbs-studio .dbs-structure-controls label{display:grid;gap:6px;font-weight:600}
+#dbs-studio .dbs-structure-controls input{width:100%;min-width:0;box-sizing:border-box}
+#dbs-studio .dbs-structure-controls>div{display:flex;gap:8px;margin-top:8px}
+#dbs-studio .dbs-structure-row{display:flex;align-items:center;padding-left:calc(var(--depth)*14px)}
+#dbs-studio .dbs-structure-row>button[data-structure-select]{display:flex;flex:1;min-width:0;padding:9px 4px;text-align:left}
+#dbs-studio .dbs-structure-row>button[data-structure-select]>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#dbs-studio .dbs-structure-row>.dbs-structure-toggle{flex:0 0 24px;width:24px;min-width:24px;padding:4px;background:transparent;border:0;color:inherit}
+#dbs-studio .dbs-structure-spacer{flex:0 0 24px}
+#dbs-studio .dbs-structure-row button:focus-visible{outline:2px solid #286ecb;outline-offset:-2px}
+#dbs-studio .dbs-structure-row>.dbs-structure-grip{flex:0 0 24px;min-width:24px;width:24px;max-width:24px;min-height:30px;padding:2px;border:0;border-radius:4px;background:transparent;color:#5c7390;font:20px/1 system-ui;cursor:grab;touch-action:none;user-select:none}
+#dbs-studio .dbs-structure-row>.dbs-structure-grip:hover,#dbs-studio .dbs-structure-row>.dbs-structure-grip:focus-visible{background:#e5efff;color:#245fb0}
+#dbs-modal .dbs-style-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border:1px solid #d7e1ef;border-radius:10px;padding:16px;margin:16px 0}
+#dbs-modal .dbs-style-groups label{display:flex;align-items:center;gap:8px;font-size:14px}
+#dbs-modal .dbs-style-groups input{width:auto}
+#dbs-modal [data-style-save]{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+#dbs-modal [data-style-save]>label{flex:1;min-width:180px;display:grid;gap:6px}
+#dbs-modal .dbs-saved-style{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #d7e1ef;padding:12px 0}
+#dbs-modal .dbs-saved-style>div{display:flex;gap:8px}
+#dbs-modal .dbs-saved-style strong{overflow-wrap:anywhere}
+#dbs-modal .dbs-version-diff{max-height:52vh;overflow:auto}
+#dbs-modal .dbs-version-diff article{display:grid;grid-template-columns:100px 1fr;gap:6px 12px;border-bottom:1px solid #d7e1ef;padding:12px 0}
+#dbs-modal .dbs-version-diff small{grid-column:2}
+#dbs-modal .dbs-diff-kind{font-size:12px;font-weight:700;color:#305982}
+@media(max-width:600px){#dbs-modal .dbs-style-groups{grid-template-columns:1fr}#dbs-modal .dbs-saved-style{align-items:start;flex-direction:column}}
+
+#dbs-modal .dbs-global-style{display:flex;flex-direction:row;gap:8px;align-items:center;flex-wrap:wrap}.dbs-global-style strong{flex:1 1 180px;overflow-wrap:anywhere}.dbs-global-style .dbs-ui-btn{white-space:normal}.dbs-workflow-dialog [data-global-create] fieldset{border:1px solid #cbd5e1;border-radius:10px;padding:12px;margin:12px 0}
+@media(max-width:600px){.dbs-global-style strong{flex-basis:100%}.dbs-global-style .dbs-ui-btn{flex:1 1 120px}}
+
+#dbs-modal [data-global-create] .dbs-check{display:flex;align-items:center;gap:8px}#dbs-modal [data-global-create] input[type=checkbox]{width:auto;flex:0 0 auto}

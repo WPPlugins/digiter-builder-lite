@@ -1,0 +1,30 @@
+[
+  {
+    "file": "inter-italic.woff",
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "original": "Inter-Italic[opsz,wght].ttf",
+    "sha256": "98e7ac352e6a8ab97f61529752c59cd0be733b801a3a224e8dbfb52a7e9c447a",
+    "bytes": 498388
+  },
+  {
+    "file": "inter-normal.woff",
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "original": "Inter[opsz,wght].ttf",
+    "sha256": "c56462b63937fc08a5063408f400876bb85ba220b77468dde6aca3d76e20ff82",
+    "bytes": 457780
+  },
+  {
+    "file": "intertight-italic.woff",
+    "source": "https://github.com/google/fonts/tree/main/ofl/intertight",
+    "original": "InterTight-Italic[wght].ttf",
+    "sha256": "44cd24c25810eb0736af6118f3cf149fe2ae54ff634670a1e815f7047ffb21a0",
+    "bytes": 322368
+  },
+  {
+    "file": "intertight-normal.woff",
+    "source": "https://github.com/google/fonts/tree/main/ofl/intertight",
+    "original": "InterTight[wght].ttf",
+    "sha256": "9c51010e1751aeb577def47232402518b6874646d78f846e9bb8baeedd4c7bac",
+    "bytes": 305352
+  }
+]

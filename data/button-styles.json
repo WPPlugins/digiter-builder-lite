@@ -1,0 +1,307 @@
+[
+  {
+    "id": "inherit",
+    "name": "Inherited design",
+    "category": "Essentials"
+  },
+  {
+    "id": "classic",
+    "name": "Classic",
+    "category": "Essentials"
+  },
+  {
+    "id": "gradient",
+    "name": "Gradient",
+    "category": "Gradients"
+  },
+  {
+    "id": "glass",
+    "name": "Glass",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "frosted",
+    "name": "Frosted",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "gold",
+    "name": "Gold",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "rose-gold",
+    "name": "Rose Gold",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "silver",
+    "name": "Silver",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "pearl",
+    "name": "Pearl",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "holographic",
+    "name": "Holographic",
+    "category": "Gradients"
+  },
+  {
+    "id": "neon",
+    "name": "Neon",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "raised",
+    "name": "Raised",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "pressed",
+    "name": "Pressed",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "soft-ui",
+    "name": "Soft Ui",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "clay",
+    "name": "Clay",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "brutalist",
+    "name": "Brutalist",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "pill",
+    "name": "Pill",
+    "category": "Essentials"
+  },
+  {
+    "id": "minimal-line",
+    "name": "Minimal Line",
+    "category": "Essentials"
+  },
+  {
+    "id": "underline",
+    "name": "Underline",
+    "category": "Essentials"
+  },
+  {
+    "id": "outline",
+    "name": "Outline",
+    "category": "Essentials"
+  },
+  {
+    "id": "soft",
+    "name": "Soft",
+    "category": "Essentials"
+  },
+  {
+    "id": "text",
+    "name": "Text",
+    "category": "Essentials"
+  },
+  {
+    "id": "flat",
+    "name": "Flat",
+    "category": "Essentials"
+  },
+  {
+    "id": "square",
+    "name": "Square",
+    "category": "Essentials"
+  },
+  {
+    "id": "capsule",
+    "name": "Capsule",
+    "category": "Essentials"
+  },
+  {
+    "id": "bevel",
+    "name": "Bevel",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "embossed",
+    "name": "Embossed",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "leather",
+    "name": "Leather",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "steel",
+    "name": "Steel",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "titanium",
+    "name": "Titanium",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "copper",
+    "name": "Copper",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "bronze",
+    "name": "Bronze",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "sapphire",
+    "name": "Sapphire",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "emerald",
+    "name": "Emerald",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "ruby",
+    "name": "Ruby",
+    "category": "Metal & luxury"
+  },
+  {
+    "id": "ocean",
+    "name": "Ocean",
+    "category": "Gradients"
+  },
+  {
+    "id": "sunset",
+    "name": "Sunset",
+    "category": "Gradients"
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "category": "Gradients"
+  },
+  {
+    "id": "candy",
+    "name": "Candy",
+    "category": "Gradients"
+  },
+  {
+    "id": "fire",
+    "name": "Fire",
+    "category": "Gradients"
+  },
+  {
+    "id": "ice",
+    "name": "Ice",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "dark-glass",
+    "name": "Dark Glass",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "glass-outline",
+    "name": "Glass Outline",
+    "category": "Glass & crystal"
+  },
+  {
+    "id": "double-border",
+    "name": "Double Border",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "dashed",
+    "name": "Dashed",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "corner-cut",
+    "name": "Corner Cut",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "retro",
+    "name": "Retro",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "arcade",
+    "name": "Arcade",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "sticker",
+    "name": "Sticker",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "ribbon",
+    "name": "Ribbon",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "spotlight",
+    "name": "Spotlight",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "gradient-border",
+    "name": "Gradient Border",
+    "category": "Gradients"
+  },
+  {
+    "id": "soft-shadow",
+    "name": "Soft Shadow",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "floating",
+    "name": "Floating",
+    "category": "Depth & shape"
+  },
+  {
+    "id": "hover-sweep",
+    "name": "Hover Sweep",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "animated-gradient",
+    "name": "Animated Gradient",
+    "category": "Expressive & motion"
+  },
+  {
+    "id": "glossy",
+    "name": "Glossy",
+    "category": "Metal & luxury"
+  }
+]

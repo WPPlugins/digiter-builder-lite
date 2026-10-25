@@ -1,0 +1,1405 @@
+{
+  "masthead": {
+    "name": {
+      "selectors": [
+        ">.dbs-masthead>div>.dbs-publication-name"
+      ],
+      "role": "title"
+    },
+    "tagline": {
+      "selectors": [
+        ">.dbs-masthead>div>.dbs-publication-tagline"
+      ],
+      "role": "body"
+    },
+    "issue": {
+      "selectors": [
+        ">.dbs-masthead>.dbs-publication-issue"
+      ],
+      "role": "body"
+    },
+    "logo.caption": {
+      "selectors": [
+        ">.dbs-masthead>.dbs-publication-logo>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "hero": {
+    "title": {
+      "selectors": [
+        ">.dbs-hero>.dbs-hero-copy>.dbs-headline"
+      ],
+      "role": "title"
+    },
+    "summary": {
+      "selectors": [
+        ">.dbs-hero>.dbs-hero-copy>.dbs-standfirst"
+      ],
+      "role": "body"
+    },
+    "byline": {
+      "selectors": [
+        ">.dbs-hero>.dbs-hero-copy>.dbs-byline"
+      ],
+      "role": "body"
+    },
+    "kicker": {
+      "selectors": [
+        ">.dbs-hero>.dbs-hero-copy>.dbs-kicker"
+      ],
+      "role": "kicker"
+    },
+    "image.caption": {
+      "selectors": [
+        ">.dbs-hero>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "story": {
+    "title": {
+      "selectors": [
+        ">.dbs-story>.dbs-story-copy>h3"
+      ],
+      "role": "title"
+    },
+    "summary": {
+      "selectors": [
+        ">.dbs-story>.dbs-story-copy>.dbs-story-summary"
+      ],
+      "role": "body"
+    },
+    "byline": {
+      "selectors": [
+        ">.dbs-story>.dbs-story-copy>.dbs-byline"
+      ],
+      "role": "body"
+    },
+    "kicker": {
+      "selectors": [
+        ">.dbs-story>.dbs-story-copy>.dbs-kicker"
+      ],
+      "role": "kicker"
+    },
+    "image.caption": {
+      "selectors": [
+        ">.dbs-story>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "heading": {
+    "text": {
+      "selectors": [
+        ">.dbs-heading"
+      ],
+      "role": "title"
+    }
+  },
+  "text": {
+    "content": {
+      "selectors": [
+        ">.dbs-prose"
+      ],
+      "role": "body"
+    }
+  },
+  "image": {
+    "image.caption": {
+      "selectors": [
+        ">.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "bubble": {
+    "title": {
+      "selectors": [
+        ">.dbs-bubble>h3"
+      ],
+      "role": "body"
+    },
+    "content": {
+      "selectors": [
+        ">.dbs-bubble>.dbs-bubble-content"
+      ],
+      "role": "body"
+    }
+  },
+  "tooltip": {
+    "label": {
+      "selectors": [
+        ">.dbs-popover>summary",
+        ">.dbs-tooltip>.dbs-tooltip-label"
+      ],
+      "role": "body"
+    },
+    "content": {
+      "selectors": [
+        ">.dbs-popover>div",
+        ">.dbs-tooltip>[role=tooltip]"
+      ],
+      "role": "body"
+    }
+  },
+  "quote": {
+    "quote": {
+      "selectors": [
+        ">.dbs-quote>p"
+      ],
+      "role": "body"
+    },
+    "author": {
+      "selectors": [
+        ">.dbs-quote>cite"
+      ],
+      "role": "body"
+    }
+  },
+  "button": {
+    "label": {
+      "selectors": [
+        ">.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "list": {
+    "items.*.text": {
+      "selectors": [
+        ">.dbs-list>li:nth-child({n})"
+      ],
+      "role": "body"
+    }
+  },
+  "facts": {
+    "title": {
+      "selectors": [
+        ">.dbs-facts>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.label": {
+      "selectors": [
+        ">.dbs-facts>dl>div:nth-child({n})>dt"
+      ],
+      "role": "body"
+    },
+    "items.*.value": {
+      "selectors": [
+        ">.dbs-facts>dl>div:nth-child({n})>dd"
+      ],
+      "role": "body"
+    }
+  },
+  "table": {
+    "caption": {
+      "selectors": [
+        ">.dbs-table-wrap>.dbs-table>caption"
+      ],
+      "role": "body"
+    },
+    "headers": {
+      "selectors": [
+        ">.dbs-table-wrap>.dbs-table>thead>tr>th"
+      ],
+      "role": "body"
+    },
+    "rows": {
+      "selectors": [
+        ">.dbs-table-wrap>.dbs-table>tbody>tr>td"
+      ],
+      "role": "body"
+    },
+    "note": {
+      "selectors": [
+        ">.dbs-caption"
+      ],
+      "role": "meta"
+    }
+  },
+  "table-search": {
+    "caption": {
+      "selectors": [
+        ">[data-dbs-table]>.dbs-table-wrap>.dbs-table>caption"
+      ],
+      "role": "body"
+    },
+    "headers": {
+      "selectors": [
+        ">[data-dbs-table]>.dbs-table-wrap>.dbs-table>thead>tr>th>button"
+      ],
+      "role": "body"
+    },
+    "rows": {
+      "selectors": [
+        ">[data-dbs-table]>.dbs-table-wrap>.dbs-table>tbody>tr>td"
+      ],
+      "role": "body"
+    },
+    "search": {
+      "selectors": [
+        ">[data-dbs-table]>label"
+      ],
+      "role": "body"
+    }
+  },
+  "toc": {
+    "title": {
+      "selectors": [
+        ">.dbs-toc>h3"
+      ],
+      "role": "title"
+    }
+  },
+  "accordion": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-accordion>details:nth-child({n})>summary"
+      ],
+      "role": "body"
+    },
+    "items.*.content": {
+      "selectors": [
+        ">.dbs-accordion>details:nth-child({n})>.dbs-prose"
+      ],
+      "role": "body"
+    }
+  },
+  "tabs": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-tabs>.dbs-tablist>button:nth-child({n})"
+      ],
+      "role": "body"
+    },
+    "items.*.content": {
+      "selectors": [
+        ">.dbs-tabs>section:nth-of-type({n})"
+      ],
+      "role": "body"
+    }
+  },
+  "gallery": {
+    "images.*.caption": {
+      "selectors": [
+        ">.dbs-gallery>a:nth-child({n})>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "video": {
+    "caption": {
+      "selectors": [
+        ">.dbs-caption"
+      ],
+      "role": "meta"
+    }
+  },
+  "audio": {
+    "caption": {
+      "selectors": [
+        ">figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "stat": {
+    "value": {
+      "selectors": [
+        ">.dbs-stat>strong"
+      ],
+      "role": "body"
+    },
+    "label": {
+      "selectors": [
+        ">.dbs-stat>span"
+      ],
+      "role": "body"
+    },
+    "source": {
+      "selectors": [
+        ">.dbs-stat>small"
+      ],
+      "role": "body"
+    }
+  },
+  "progress": {
+    "label": {
+      "selectors": [
+        ">.dbs-progress>div>.dbs-progress-label"
+      ],
+      "role": "body"
+    }
+  },
+  "rating": {
+    "label": {
+      "selectors": [
+        ">.dbs-rating>strong"
+      ],
+      "role": "body"
+    },
+    "note": {
+      "selectors": [
+        ">.dbs-rating>p"
+      ],
+      "role": "body"
+    }
+  },
+  "review": {
+    "title": {
+      "selectors": [
+        ">.dbs-review>.dbs-verdict>div>h3"
+      ],
+      "role": "title"
+    },
+    "verdict": {
+      "selectors": [
+        ">.dbs-review>.dbs-verdict>div>.dbs-review-copy"
+      ],
+      "role": "body"
+    },
+    "pros": {
+      "selectors": [
+        ">.dbs-review>.dbs-grid>.dbs-pros>ul>li"
+      ],
+      "role": "body"
+    },
+    "cons": {
+      "selectors": [
+        ">.dbs-review>.dbs-grid>.dbs-cons>ul>li"
+      ],
+      "role": "body"
+    }
+  },
+  "steps": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-steps>li:nth-child({n})>div>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.content": {
+      "selectors": [
+        ">.dbs-steps>li:nth-child({n})>div>.dbs-step-copy"
+      ],
+      "role": "body"
+    }
+  },
+  "timeline": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-timeline>li:nth-child({n})>div>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.content": {
+      "selectors": [
+        ">.dbs-timeline>li:nth-child({n})>div>.dbs-step-copy"
+      ],
+      "role": "body"
+    },
+    "items.*.date": {
+      "selectors": [
+        ">.dbs-timeline>li:nth-child({n})>.dbs-step-index"
+      ],
+      "role": "meta"
+    }
+  },
+  "author": {
+    "name": {
+      "selectors": [
+        ">.dbs-author>div>strong"
+      ],
+      "role": "title"
+    },
+    "role": {
+      "selectors": [
+        ">.dbs-author>div>small"
+      ],
+      "role": "body"
+    },
+    "bio": {
+      "selectors": [
+        ">.dbs-author>div>p"
+      ],
+      "role": "body"
+    },
+    "image.caption": {
+      "selectors": [
+        ">.dbs-author>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "sources": {
+    "title": {
+      "selectors": [
+        ">.dbs-sources>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.label": {
+      "selectors": [
+        ">.dbs-sources>ul>li:nth-child({n})"
+      ],
+      "role": "body"
+    },
+    "correction": {
+      "selectors": [
+        ">.dbs-sources>.dbs-correction"
+      ],
+      "role": "body"
+    }
+  },
+  "pricing": {
+    "title": {
+      "selectors": [
+        ">.dbs-pricing>h3"
+      ],
+      "role": "body"
+    },
+    "price": {
+      "selectors": [
+        ">.dbs-pricing>strong"
+      ],
+      "role": "body"
+    },
+    "period": {
+      "selectors": [
+        ">.dbs-pricing>small"
+      ],
+      "role": "body"
+    },
+    "features": {
+      "selectors": [
+        ">.dbs-pricing>ul>li"
+      ],
+      "role": "body"
+    },
+    "label": {
+      "selectors": [
+        ">.dbs-pricing>.dbs-button>.dbs-button-label",
+        ">.dbs-pricing>.dbs-action-link"
+      ],
+      "role": "body"
+    }
+  },
+  "countdown": {
+    "title": {
+      "selectors": [
+        ">.dbs-countdown>h3"
+      ],
+      "role": "body"
+    },
+    "date": {
+      "selectors": [
+        ">.dbs-countdown>time:not([data-countdown-complete])"
+      ],
+      "role": "body"
+    },
+    "complete": {
+      "selectors": [
+        ">.dbs-countdown>time[data-countdown-complete]"
+      ],
+      "role": "body"
+    }
+  },
+  "code": {
+    "language": {
+      "selectors": [
+        ">.dbs-code>figcaption"
+      ],
+      "role": "body"
+    },
+    "code": {
+      "selectors": [
+        ">.dbs-code>pre>code"
+      ],
+      "role": "body"
+    }
+  },
+  "button-group": {
+    "items.*.label": {
+      "selectors": [
+        ">.dbs-button-group>.dbs-button:nth-child({n})>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "icon-list": {
+    "items.*.text": {
+      "selectors": [
+        ">.dbs-icon-list>li:nth-child({n})>.dbs-icon-list-text"
+      ],
+      "role": "body"
+    }
+  },
+  "callout": {
+    "title": {
+      "selectors": [
+        ">.dbs-callout>div>h2"
+      ],
+      "role": "title"
+    },
+    "content": {
+      "selectors": [
+        ">.dbs-callout>div>.dbs-callout-copy"
+      ],
+      "role": "body"
+    },
+    "label": {
+      "selectors": [
+        ">.dbs-callout>div>.dbs-button>.dbs-button-label",
+        ">.dbs-callout>div>.dbs-action-link"
+      ],
+      "role": "body"
+    },
+    "image.caption": {
+      "selectors": [
+        ">.dbs-callout>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "dual-heading": {
+    "before": {
+      "selectors": [
+        ">.dbs-heading>.dbs-heading-before"
+      ],
+      "role": "title"
+    },
+    "after": {
+      "selectors": [
+        ">.dbs-heading>.dbs-heading-after"
+      ],
+      "role": "title"
+    },
+    "accent": {
+      "selectors": [
+        ">.dbs-heading>.dbs-accent"
+      ],
+      "role": "title"
+    }
+  },
+  "animated-heading": {
+    "before": {
+      "selectors": [
+        ">.dbs-heading>.dbs-heading-before"
+      ],
+      "role": "title"
+    },
+    "after": {
+      "selectors": [
+        ">.dbs-heading>.dbs-heading-after"
+      ],
+      "role": "title"
+    },
+    "words": {
+      "selectors": [
+        ">.dbs-heading>.dbs-accent"
+      ],
+      "role": "title"
+    }
+  },
+  "testimonials": {
+    "title": {
+      "selectors": [
+        ">h2"
+      ],
+      "role": "title"
+    },
+    "items.*.quote": {
+      "selectors": [
+        ">.dbs-grid>.dbs-testimonial:nth-child({n})>blockquote"
+      ],
+      "role": "body"
+    },
+    "items.*.name": {
+      "selectors": [
+        ">.dbs-grid>.dbs-testimonial:nth-child({n})>figcaption>strong"
+      ],
+      "role": "body"
+    },
+    "items.*.role": {
+      "selectors": [
+        ">.dbs-grid>.dbs-testimonial:nth-child({n})>figcaption>span:first-of-type"
+      ],
+      "role": "body"
+    },
+    "items.*.image.caption": {
+      "selectors": [
+        ">.dbs-grid>.dbs-testimonial:nth-child({n})>figcaption>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "team": {
+    "items.*.name": {
+      "selectors": [
+        ">.dbs-grid>.dbs-team:nth-child({n})>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.role": {
+      "selectors": [
+        ">.dbs-grid>.dbs-team:nth-child({n})>strong"
+      ],
+      "role": "body"
+    },
+    "items.*.bio": {
+      "selectors": [
+        ">.dbs-grid>.dbs-team:nth-child({n})>p"
+      ],
+      "role": "body"
+    },
+    "items.*.image.caption": {
+      "selectors": [
+        ">.dbs-grid>.dbs-team:nth-child({n})>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "logo-grid": {
+    "items.*.image.caption": {
+      "selectors": [
+        ">.dbs-logo-grid>.dbs-grid>.dbs-logo:nth-child({n}) .dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "slider": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-carousel>.dbs-carousel-track>.dbs-slide:nth-child({n})>.dbs-slide-copy>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.content": {
+      "selectors": [
+        ">.dbs-carousel>.dbs-carousel-track>.dbs-slide:nth-child({n})>.dbs-slide-copy>.dbs-slide-text"
+      ],
+      "role": "body"
+    },
+    "items.*.label": {
+      "selectors": [
+        ">.dbs-carousel>.dbs-carousel-track>.dbs-slide:nth-child({n})>.dbs-slide-copy>.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "items.*.image.caption": {
+      "selectors": [
+        ">.dbs-carousel>.dbs-carousel-track>.dbs-slide:nth-child({n})>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "image-carousel": {
+    "images.*.caption": {
+      "selectors": [
+        ">.dbs-carousel>.dbs-carousel-track>.dbs-slide:nth-child({n})>a>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "filter-gallery": {
+    "all": {
+      "selectors": [
+        ">[data-dbs-filter]>.dbs-filter-controls>button:first-child"
+      ],
+      "role": "body"
+    },
+    "items.*.category": {
+      "selectors": [
+        ">[data-dbs-filter]>.dbs-filter-controls>button[data-filter-index~=\"{i}\"]"
+      ],
+      "role": "body"
+    },
+    "items.*.image.caption": {
+      "selectors": [
+        ">[data-dbs-filter]>.dbs-grid>.dbs-filter-item:nth-child({n})>a>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "image-compare": {
+    "beforeLabel": {
+      "selectors": [
+        ">.dbs-compare>.dbs-compare-before"
+      ],
+      "role": "body"
+    },
+    "afterLabel": {
+      "selectors": [
+        ">.dbs-compare>.dbs-compare-after"
+      ],
+      "role": "body"
+    },
+    "before.caption": {
+      "selectors": [
+        ">.dbs-compare>.dbs-compare-overlay>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    },
+    "after.caption": {
+      "selectors": [
+        ">.dbs-compare>.dbs-compare-base>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "hotspot": {
+    "image.caption": {
+      "selectors": [
+        ">.dbs-hotspots>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    },
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-hotspots>details:nth-of-type({n})>div>strong"
+      ],
+      "role": "body"
+    },
+    "items.*.content": {
+      "selectors": [
+        ">.dbs-hotspots>details:nth-of-type({n})>div>.dbs-hotspot-copy"
+      ],
+      "role": "body"
+    }
+  },
+  "flipbox": {
+    "title": {
+      "selectors": [
+        ">.dbs-flipbox>summary>strong"
+      ],
+      "role": "body"
+    },
+    "front": {
+      "selectors": [
+        ">.dbs-flipbox>summary>.dbs-flip-front"
+      ],
+      "role": "body"
+    },
+    "back": {
+      "selectors": [
+        ">.dbs-flipbox>.dbs-flip-back>.dbs-flip-copy"
+      ],
+      "role": "body"
+    },
+    "label": {
+      "selectors": [
+        ">.dbs-flipbox>.dbs-flip-back>.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "toggle": {
+      "selectors": [
+        ">.dbs-flipbox>summary>.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "image.caption": {
+      "selectors": [
+        ">.dbs-flipbox>summary>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "image-panels": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-grid>.dbs-image-panel:nth-child({n})>div>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.text": {
+      "selectors": [
+        ">.dbs-grid>.dbs-image-panel:nth-child({n})>div>p"
+      ],
+      "role": "body"
+    },
+    "items.*.image.caption": {
+      "selectors": [
+        ">.dbs-grid>.dbs-image-panel:nth-child({n})>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "business-hours": {
+    "title": {
+      "selectors": [
+        ">.dbs-business-hours>h3"
+      ],
+      "role": "body"
+    },
+    "items.*.day": {
+      "selectors": [
+        ">.dbs-business-hours>dl>div:nth-child({n})>dt"
+      ],
+      "role": "body"
+    },
+    "items.*.hours": {
+      "selectors": [
+        ">.dbs-business-hours>dl>div:nth-child({n})>dd"
+      ],
+      "role": "body"
+    },
+    "note": {
+      "selectors": [
+        ">.dbs-business-hours>p"
+      ],
+      "role": "body"
+    }
+  },
+  "price-list": {
+    "title": {
+      "selectors": [
+        ">h3"
+      ],
+      "role": "title"
+    },
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-price-list>li:nth-child({n})>div>h4"
+      ],
+      "role": "body"
+    },
+    "items.*.description": {
+      "selectors": [
+        ">.dbs-price-list>li:nth-child({n})>div>p"
+      ],
+      "role": "body"
+    },
+    "items.*.price": {
+      "selectors": [
+        ">.dbs-price-list>li:nth-child({n})>strong"
+      ],
+      "role": "body"
+    },
+    "items.*.image.caption": {
+      "selectors": [
+        ">.dbs-price-list>li:nth-child({n})>.dbs-figure>figcaption"
+      ],
+      "role": "body"
+    }
+  },
+  "coupon": {
+    "title": {
+      "selectors": [
+        ">.dbs-coupon>h3"
+      ],
+      "role": "body"
+    },
+    "description": {
+      "selectors": [
+        ">.dbs-coupon>p"
+      ],
+      "role": "body"
+    },
+    "code": {
+      "selectors": [
+        ">.dbs-coupon>code"
+      ],
+      "role": "body"
+    },
+    "copy": {
+      "selectors": [
+        ">.dbs-coupon>button[data-dbs-copy]>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "label": {
+      "selectors": [
+        ">.dbs-coupon>a.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "download": {
+    "label": {
+      "selectors": [
+        ">.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "description": {
+      "selectors": [
+        ">p"
+      ],
+      "role": "body"
+    }
+  },
+  "search": {
+    "label": {
+      "selectors": [
+        ">.dbs-search>label"
+      ],
+      "role": "body"
+    },
+    "button": {
+      "selectors": [
+        ">.dbs-search>div>button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "nav-menu": {
+    "toggle": {
+      "selectors": [
+        ">.dbs-navigation>.dbs-menu-toggle"
+      ],
+      "role": "body"
+    }
+  },
+  "breadcrumbs": {
+    "home": {
+      "selectors": [
+        ">.dbs-breadcrumbs>a:first-child"
+      ],
+      "role": "body"
+    },
+    "separator": {
+      "selectors": [
+        ">.dbs-breadcrumbs>[aria-hidden=true]"
+      ],
+      "role": "body"
+    }
+  },
+  "sitemap": {
+    "title": {
+      "selectors": [
+        ">nav>h3"
+      ],
+      "role": "title"
+    }
+  },
+  "categories": {
+    "title": {
+      "selectors": [
+        ">h3"
+      ],
+      "role": "title"
+    }
+  },
+  "post-navigation": {
+    "previous": {
+      "selectors": [
+        ">.dbs-post-navigation>[data-direction=previous]>small"
+      ],
+      "role": "body"
+    },
+    "next": {
+      "selectors": [
+        ">.dbs-post-navigation>[data-direction=next]>small"
+      ],
+      "role": "body"
+    }
+  },
+  "dynamic-field": {
+    "before": {
+      "selectors": [
+        ">.dbs-dynamic [data-dynamic-part=before]"
+      ],
+      "role": "body"
+    },
+    "after": {
+      "selectors": [
+        ">.dbs-dynamic [data-dynamic-part=after]"
+      ],
+      "role": "body"
+    },
+    "fallback": {
+      "selectors": [
+        ">.dbs-dynamic [data-dynamic-part=fallback]"
+      ],
+      "role": "body"
+    }
+  },
+  "content-toggle": {
+    "firstLabel": {
+      "selectors": [
+        ">.dbs-content-toggle>.dbs-tablist>button:first-child"
+      ],
+      "role": "body"
+    },
+    "secondLabel": {
+      "selectors": [
+        ">.dbs-content-toggle>.dbs-tablist>button:nth-child(2)"
+      ],
+      "role": "body"
+    },
+    "first": {
+      "selectors": [
+        ">.dbs-content-toggle>section:first-of-type"
+      ],
+      "role": "body"
+    },
+    "second": {
+      "selectors": [
+        ">.dbs-content-toggle>section:nth-of-type(2)"
+      ],
+      "role": "body"
+    }
+  },
+  "popup": {
+    "label": {
+      "selectors": [
+        ">[data-dbs-modal]>button>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "title": {
+      "selectors": [
+        ">[data-dbs-modal]>dialog>h2"
+      ],
+      "role": "body"
+    },
+    "content": {
+      "selectors": [
+        ">[data-dbs-modal]>dialog>.dbs-modal-copy"
+      ],
+      "role": "body"
+    }
+  },
+  "offcanvas": {
+    "label": {
+      "selectors": [
+        ">[data-dbs-modal]>button>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "title": {
+      "selectors": [
+        ">[data-dbs-modal]>dialog>h2"
+      ],
+      "role": "body"
+    },
+    "content": {
+      "selectors": [
+        ">[data-dbs-modal]>dialog>.dbs-modal-copy"
+      ],
+      "role": "body"
+    }
+  },
+  "notice": {
+    "title": {
+      "selectors": [
+        ">.dbs-notice>div>strong"
+      ],
+      "role": "body"
+    },
+    "content": {
+      "selectors": [
+        ">.dbs-notice>div>.dbs-notice-copy"
+      ],
+      "role": "body"
+    }
+  },
+  "counter": {
+    "prefix": {
+      "selectors": [
+        ">.dbs-stat>strong>.dbs-counter-prefix"
+      ],
+      "role": "body"
+    },
+    "suffix": {
+      "selectors": [
+        ">.dbs-stat>strong>.dbs-counter-suffix"
+      ],
+      "role": "body"
+    },
+    "label": {
+      "selectors": [
+        ">.dbs-stat>span"
+      ],
+      "role": "body"
+    }
+  },
+  "video-gallery": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-grid>figure:nth-child({n})>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "social-links": {
+    "items.*.label": {
+      "selectors": [
+        ">.dbs-social-links>[data-social-index=\"{i}\"]>.dbs-social-label"
+      ],
+      "role": "body"
+    }
+  },
+  "form": {
+    "title": {
+      "selectors": [
+        ">.dbs-contact-form>h3"
+      ],
+      "role": "body"
+    },
+    "fields.*.label": {
+      "selectors": [
+        ">.dbs-contact-form [data-form-field=\"{i}\"]>label"
+      ],
+      "role": "body"
+    },
+    "fields.*.options": {
+      "selectors": [
+        ">.dbs-contact-form [data-form-field=\"{i}\"]>select"
+      ],
+      "role": "body"
+    },
+    "fields.*.placeholder": {
+      "selectors": [
+        ">.dbs-contact-form [data-form-field=\"{i}\"]>:is(input,textarea)::placeholder"
+      ],
+      "role": "body"
+    },
+    "button": {
+      "selectors": [
+        ">.dbs-contact-form>button[type=submit]>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "success": {
+      "selectors": [
+        ">.dbs-contact-form>[data-form-status]"
+      ],
+      "role": "body"
+    },
+    "consent": {
+      "selectors": [
+        ">.dbs-contact-form>[data-form-final]>label"
+      ],
+      "role": "body"
+    },
+    "stepTitles": {
+      "selectors": [
+        ">.dbs-contact-form>fieldset>legend"
+      ],
+      "role": "body"
+    },
+    "nextLabel": {
+      "selectors": [
+        ">.dbs-contact-form>.dbs-form-navigation>[data-form-next]"
+      ],
+      "role": "body"
+    },
+    "backLabel": {
+      "selectors": [
+        ">.dbs-contact-form>.dbs-form-navigation>[data-form-back]"
+      ],
+      "role": "body"
+    }
+  },
+  "login": {
+    "label": {
+      "selectors": [
+        ">.dbs-login>.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "registration": {
+    "label": {
+      "selectors": [
+        ">.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "payment": {
+    "label": {
+      "selectors": [
+        ">.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "woo-cart-link": {
+    "label": {
+      "selectors": [
+        ">.dbs-button>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "device-frame": {
+    "image.caption": {
+      "selectors": [
+        ">.dbs-device-frame>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "image-scroll": {
+    "image.caption": {
+      "selectors": [
+        ">.dbs-image-scroll>.dbs-figure>figcaption"
+      ],
+      "role": "meta"
+    }
+  },
+  "content-ticker": {
+    "items.*.title": {
+      "selectors": [
+        ">.dbs-carousel>.dbs-carousel-track>.dbs-slide:nth-child({n})"
+      ],
+      "role": "body"
+    }
+  },
+  "mega-menu": {
+    "items.*.label": {
+      "selectors": [
+        ">.dbs-mega-menu>ul>li:nth-child({n})>:is(a,span,button)"
+      ],
+      "role": "body"
+    }
+  },
+  "woo-mini-cart": {
+    "label": {
+      "selectors": [
+        ">[data-dbs-mini-cart]>button>.dbs-button-label",
+        ">[data-dbs-mini-cart]>dialog>a"
+      ],
+      "role": "body"
+    },
+    "title": {
+      "selectors": [
+        ">[data-dbs-mini-cart]>dialog>h2"
+      ],
+      "role": "body"
+    }
+  },
+  "posts": {
+    "allLabel": {
+      "selectors": [
+        ">:is(.dbs-posts,.dbs-post-loop) .dbs-query-filters>button:first-child"
+      ],
+      "role": "body"
+    },
+    "loadLabel": {
+      "selectors": [
+        ">:is(.dbs-posts,.dbs-post-loop) [data-query-next]>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "title": {
+      "selectors": [
+        ">.dbs-posts>h2"
+      ],
+      "role": "title"
+    }
+  },
+  "loop": {
+    "allLabel": {
+      "selectors": [
+        ">:is(.dbs-posts,.dbs-post-loop) .dbs-query-filters>button:first-child"
+      ],
+      "role": "body"
+    },
+    "loadLabel": {
+      "selectors": [
+        ">:is(.dbs-posts,.dbs-post-loop) [data-query-next]>.dbs-button-label"
+      ],
+      "role": "body"
+    }
+  },
+  "quiz": {
+    "title": {
+      "selectors": [
+        ">.dbs-quiz>h3"
+      ],
+      "role": "body"
+    },
+    "intro": {
+      "selectors": [
+        ">.dbs-quiz>.dbs-interaction-intro"
+      ],
+      "role": "body"
+    },
+    "questions.*.question": {
+      "selectors": [
+        ">.dbs-quiz [data-quiz-source=\"{i}\"]>legend"
+      ],
+      "role": "body"
+    },
+    "questions.*.options": {
+      "selectors": [
+        ">.dbs-quiz [data-quiz-source=\"{i}\"] [data-quiz-option]>span"
+      ],
+      "role": "body"
+    },
+    "questions.*.explanation": {
+      "selectors": [
+        ">.dbs-quiz [data-quiz-review-index=\"{i}\"]>p"
+      ],
+      "role": "body"
+    },
+    "button": {
+      "selectors": [
+        ">.dbs-quiz [data-quiz-submit]>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "retryLabel": {
+      "selectors": [
+        ">.dbs-quiz [data-quiz-retry]>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "passMessage": {
+      "selectors": [
+        ">.dbs-quiz>[data-interaction-status][data-result=pass]"
+      ],
+      "role": "body"
+    },
+    "failMessage": {
+      "selectors": [
+        ">.dbs-quiz>[data-interaction-status][data-result=fail]"
+      ],
+      "role": "body"
+    }
+  },
+  "poll": {
+    "title": {
+      "selectors": [
+        ">.dbs-poll>h3"
+      ],
+      "role": "body"
+    },
+    "question": {
+      "selectors": [
+        ">.dbs-poll>fieldset>legend"
+      ],
+      "role": "body"
+    },
+    "options.*.label": {
+      "selectors": [
+        ">.dbs-poll [data-poll-source=\"{i}\"]>span:first-of-type"
+      ],
+      "role": "body"
+    },
+    "button": {
+      "selectors": [
+        ">.dbs-poll [data-poll-submit]>.dbs-button-label"
+      ],
+      "role": "body"
+    },
+    "success": {
+      "selectors": [
+        ">.dbs-poll>[data-interaction-status]:not([data-result=closed])"
+      ],
+      "role": "body"
+    },
+    "closedMessage": {
+      "selectors": [
+        ">.dbs-poll>[data-interaction-status][data-result=closed]"
+      ],
+      "role": "body"
+    }
+  }
+}

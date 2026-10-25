@@ -1,0 +1,547 @@
+[
+  {
+    "key": "label",
+    "label": "Navigator label",
+    "type": "text",
+    "default": "",
+    "group": "Advanced"
+  },
+  {
+    "key": "hideTablet",
+    "label": "Hide on tablet",
+    "type": "checkbox",
+    "default": false,
+    "group": "Responsive"
+  },
+  {
+    "key": "alignTablet",
+    "label": "Tablet alignment",
+    "type": "select",
+    "default": "inherit",
+    "group": "Responsive",
+    "options": [
+      "inherit",
+      "left",
+      "center",
+      "right",
+      "justify"
+    ]
+  },
+  {
+    "key": "paddingTopTablet",
+    "label": "Tablet padding top (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "paddingRightTablet",
+    "label": "Tablet padding right (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "paddingBottomTablet",
+    "label": "Tablet padding bottom (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "paddingLeftTablet",
+    "label": "Tablet padding left (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "spaceTablet",
+    "label": "Tablet bottom spacing (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 240
+  },
+  {
+    "key": "alignMobile",
+    "label": "Mobile alignment",
+    "type": "select",
+    "default": "inherit",
+    "group": "Responsive",
+    "options": [
+      "inherit",
+      "left",
+      "center",
+      "right",
+      "justify"
+    ]
+  },
+  {
+    "key": "paddingTopMobile",
+    "label": "Mobile padding top (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "paddingRightMobile",
+    "label": "Mobile padding right (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "paddingBottomMobile",
+    "label": "Mobile padding bottom (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "paddingLeftMobile",
+    "label": "Mobile padding left (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 200
+  },
+  {
+    "key": "spaceMobile",
+    "label": "Mobile bottom spacing (-1 inherits)",
+    "type": "number",
+    "default": -1,
+    "group": "Responsive",
+    "min": -1,
+    "max": 240
+  },
+  {
+    "key": "marginTop",
+    "label": "Top margin",
+    "type": "number",
+    "default": 0,
+    "group": "Advanced",
+    "min": -200,
+    "max": 400
+  },
+  {
+    "key": "maxWidth",
+    "label": "Module maximum width (0 inherits)",
+    "type": "number",
+    "default": 0,
+    "group": "Advanced",
+    "min": 0,
+    "max": 2000
+  },
+  {
+    "key": "minHeight",
+    "label": "Minimum height",
+    "type": "number",
+    "default": 0,
+    "group": "Advanced",
+    "min": 0,
+    "max": 1500
+  },
+  {
+    "key": "opacity",
+    "label": "Opacity (%)",
+    "type": "number",
+    "default": 100,
+    "group": "Advanced",
+    "min": 0,
+    "max": 100
+  },
+  {
+    "key": "rotate",
+    "label": "Rotation (degrees)",
+    "type": "number",
+    "default": 0,
+    "group": "Advanced",
+    "min": -180,
+    "max": 180
+  },
+  {
+    "key": "zIndex",
+    "label": "Stack order",
+    "type": "number",
+    "default": 0,
+    "group": "Advanced",
+    "min": 0,
+    "max": 100
+  },
+  {
+    "key": "hover",
+    "label": "Hover effect",
+    "type": "select",
+    "default": "none",
+    "group": "Effects",
+    "options": [
+      "none",
+      "lift",
+      "grow",
+      "shadow"
+    ]
+  },
+  {
+    "key": "animation",
+    "label": "Entrance animation",
+    "type": "select",
+    "default": "none",
+    "group": "Effects",
+    "options": [
+      "none",
+      "fade",
+      "slide-up",
+      "slide-left",
+      "zoom"
+    ]
+  },
+  {
+    "key": "duration",
+    "label": "Animation duration (ms)",
+    "type": "number",
+    "default": 600,
+    "group": "Effects",
+    "min": 100,
+    "max": 3000
+  },
+  {
+    "key": "delay",
+    "label": "Animation delay (ms)",
+    "type": "number",
+    "default": 0,
+    "group": "Effects",
+    "min": 0,
+    "max": 3000
+  },
+  {
+    "key": "sticky",
+    "label": "Sticky position",
+    "type": "checkbox",
+    "default": false,
+    "group": "Effects"
+  },
+  {
+    "key": "stickyTop",
+    "label": "Sticky offset",
+    "type": "number",
+    "default": 20,
+    "group": "Effects",
+    "min": 0,
+    "max": 300
+  },
+  {
+    "key": "audience",
+    "label": "Audience",
+    "type": "select",
+    "default": "all",
+    "group": "Display conditions",
+    "options": [
+      "all",
+      "guests",
+      "members"
+    ]
+  },
+  {
+    "key": "start",
+    "label": "Visible from (UTC: 2026-10-01T08:00:00Z)",
+    "type": "text",
+    "default": "",
+    "group": "Display conditions"
+  },
+  {
+    "key": "end",
+    "label": "Visible until (UTC: 2026-10-01T18:00:00Z)",
+    "type": "text",
+    "default": "",
+    "group": "Display conditions"
+  },
+  {
+    "key": "cssClass",
+    "label": "CSS classes",
+    "type": "text",
+    "default": "",
+    "group": "Advanced"
+  },
+  {
+    "key": "customCSS",
+    "label": "Custom CSS declarations (this module)",
+    "type": "text",
+    "default": "",
+    "group": "Advanced"
+  },
+  {
+    "key": "gridColumnStartDesktop",
+    "label": "Grid ColumnStart Desktop",
+    "type": "number",
+    "default": 0,
+    "min": 0,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridColumnSpanDesktop",
+    "label": "Grid ColumnSpan Desktop",
+    "type": "number",
+    "default": 0,
+    "min": 0,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridRowStartDesktop",
+    "label": "Grid RowStart Desktop",
+    "type": "number",
+    "default": 0,
+    "min": 0,
+    "max": 100,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridRowSpanDesktop",
+    "label": "Grid RowSpan Desktop",
+    "type": "number",
+    "default": 0,
+    "min": 0,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridColumnStartTablet",
+    "label": "Grid ColumnStart Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridColumnSpanTablet",
+    "label": "Grid ColumnSpan Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridRowStartTablet",
+    "label": "Grid RowStart Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 100,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridRowSpanTablet",
+    "label": "Grid RowSpan Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridColumnStartMobile",
+    "label": "Grid ColumnStart Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridColumnSpanMobile",
+    "label": "Grid ColumnSpan Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridRowStartMobile",
+    "label": "Grid RowStart Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 100,
+    "group": "Responsive"
+  },
+  {
+    "key": "gridRowSpanMobile",
+    "label": "Grid RowSpan Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 12,
+    "group": "Responsive"
+  },
+  {
+    "key": "flexGrowDesktop",
+    "label": "Flex Grow Desktop",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 24,
+    "hidden": true
+  },
+  {
+    "key": "flexShrinkDesktop",
+    "label": "Flex Shrink Desktop",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 24,
+    "hidden": true
+  },
+  {
+    "key": "flexOrderDesktop",
+    "label": "Flex Order Desktop",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 100,
+    "hidden": true
+  },
+  {
+    "key": "flexBasisDesktop",
+    "label": "Flex basis Desktop",
+    "type": "text",
+    "default": "",
+    "hidden": true
+  },
+  {
+    "key": "flexSelfDesktop",
+    "label": "Flex alignment Desktop",
+    "type": "select",
+    "default": "inherit",
+    "options": [
+      "inherit",
+      "auto",
+      "start",
+      "center",
+      "end",
+      "stretch",
+      "baseline"
+    ],
+    "hidden": true
+  },
+  {
+    "key": "flexGrowTablet",
+    "label": "Flex Grow Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 24,
+    "hidden": true
+  },
+  {
+    "key": "flexShrinkTablet",
+    "label": "Flex Shrink Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 24,
+    "hidden": true
+  },
+  {
+    "key": "flexOrderTablet",
+    "label": "Flex Order Tablet",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 100,
+    "hidden": true
+  },
+  {
+    "key": "flexBasisTablet",
+    "label": "Flex basis Tablet",
+    "type": "text",
+    "default": "",
+    "hidden": true
+  },
+  {
+    "key": "flexSelfTablet",
+    "label": "Flex alignment Tablet",
+    "type": "select",
+    "default": "inherit",
+    "options": [
+      "inherit",
+      "auto",
+      "start",
+      "center",
+      "end",
+      "stretch",
+      "baseline"
+    ],
+    "hidden": true
+  },
+  {
+    "key": "flexGrowMobile",
+    "label": "Flex Grow Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 24,
+    "hidden": true
+  },
+  {
+    "key": "flexShrinkMobile",
+    "label": "Flex Shrink Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 24,
+    "hidden": true
+  },
+  {
+    "key": "flexOrderMobile",
+    "label": "Flex Order Mobile",
+    "type": "number",
+    "default": -1,
+    "min": -1,
+    "max": 100,
+    "hidden": true
+  },
+  {
+    "key": "flexBasisMobile",
+    "label": "Flex basis Mobile",
+    "type": "text",
+    "default": "",
+    "hidden": true
+  },
+  {
+    "key": "flexSelfMobile",
+    "label": "Flex alignment Mobile",
+    "type": "select",
+    "default": "inherit",
+    "options": [
+      "inherit",
+      "auto",
+      "start",
+      "center",
+      "end",
+      "stretch",
+      "baseline"
+    ],
+    "hidden": true
+  }
+]
