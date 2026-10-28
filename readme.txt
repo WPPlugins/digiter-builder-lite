@@ -4,7 +4,7 @@ Tags: page builder, visual editor, responsive, layouts
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,6 +14,14 @@ A free visual page builder with responsive layouts and separate draft and public
 Digiter Builder Lite provides 36 content and layout modules and 4 bundled templates. Build with sections, columns, headings, text, images, buttons, galleries, tabs, accordions and more. Preview responsive layouts, save drafts and publish explicitly.
 
 Included tools work without payment, a license key, registration or a time limit. Shared styles, reusable components, saved versions and design package import/export are included. AI generation and the commercial updater are not included. Plugin updates use WordPress.org.
+
+**Buy the Full version from WordPress**
+
+Administrators can open **Full version** under the plugin menu or use **Buy Full version** on the Plugins screen. [Open Digiter Shop](https://digiter.org/shop/?product=digiter-builder-studio), choose Digiter Builder, review the current price and renewal terms, and complete checkout on digiter.org. Recurring plans require a verified Digiter Account. Download the Full ZIP and license from the order or Customer Account. Back up your site, test on staging, deactivate Lite, and install the Full ZIP through Plugins > Add New > Upload Plugin. Activate the license in the Full plugin's License screen.
+
+Lite and Full use separate storage identifiers. There is no automatic conversion of Lite layouts into the Full edition. Keep your backup and verify existing content on staging before switching.
+
+All Lite features remain free. These are ordinary optional links: Lite makes no new external requests and never downloads or installs premium code. [Full version documentation](https://digiter.org/digiter-shop-documentation/digiter-builder/).
 
 == Installation ==
 1. Back up and test on staging.
@@ -48,6 +56,9 @@ Original PHP and JavaScript sources are included. Third-party notices are in doc
 1. Original Digiter Builder commercial-edition editor screenshot from digiter.org, included for visual reference. The example page advertises the full edition's 110 modules; Digiter Builder Lite includes 36 modules and 4 templates. Commercial-only features are not included in this free plugin.
 
 == Changelog ==
+
+= 1.0.4 =
+* Add optional Full version purchase links and clear checkout, installation and edition-transition instructions in WordPress.
 
 = 1.0.3 =
 * Preserve the site stylesheet registry while rendering isolated previews and saved content.

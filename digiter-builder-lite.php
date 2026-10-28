@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Digiter Builder Lite
  * Description: Free visual page builder with responsive layouts, reusable components and separate draft and publication controls.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: Digiter Team
  * Author URI: https://digiter.org
  * License: GPL-2.0-or-later
@@ -11,6 +11,7 @@
  * Requires PHP: 8.2
  */
 defined('ABSPATH') || exit;
+require_once __DIR__ . '/includes/class-full-version.php';
 
 // Both editions use the Builder class namespace. Load one edition only.
 if (defined('DBS_VERSION') || defined('DIGIBL_VERSION')) { return; }
@@ -24,7 +25,7 @@ if (in_array($digibl_other_edition, (array) get_option('active_plugins', []), tr
 }
 
 // Editor cache bypass is set only after capability and nonce checks in front_editor().
-define('DIGIBL_VERSION', '1.0.3');
+define('DIGIBL_VERSION', '1.0.4');
 define('DIGIBL_FILE', __FILE__);
 define('DIGIBL_PATH', plugin_dir_path(__FILE__));
 define('DIGIBL_URL', plugin_dir_url(__FILE__));
