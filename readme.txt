@@ -4,13 +4,16 @@ Tags: page builder, visual editor, responsive, layouts
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A free visual page builder with responsive layouts and separate draft and publication controls.
 
 == Description ==
+
+[Website: digiter.org](https://digiter.org/) | [Full version / Shop](https://digiter.org/shop/?product=digiter-builder-studio)
+
 Digiter Builder Lite provides 36 content and layout modules and 4 bundled templates. Build with sections, columns, headings, text, images, buttons, galleries, tabs, accordions and more. Preview responsive layouts, save drafts and publish explicitly.
 
 Included tools work without payment, a license key, registration or a time limit. Shared styles, reusable components, saved versions and design package import/export are included. AI generation and the commercial updater are not included. Plugin updates use WordPress.org.
@@ -54,8 +57,12 @@ Original PHP and JavaScript sources are included. Third-party notices are in doc
 == Screenshots ==
 
 1. Original Digiter Builder commercial-edition editor screenshot from digiter.org, included for visual reference. The example page advertises the full edition's 110 modules; Digiter Builder Lite includes 36 modules and 4 templates. Commercial-only features are not included in this free plugin.
+2. Digiter Builder Full — dashboard. Workspace overview, recent pages, design tools and license status, shown in preview mode. This screenshot shows the separate Full edition.
 
 == Changelog ==
+
+= 1.0.5 =
+* Make the website and Full version shop links visible at the beginning of the description and provide the product homepage link.
 
 = 1.0.4 =
 * Add optional Full version purchase links and clear checkout, installation and edition-transition instructions in WordPress.
