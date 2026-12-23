@@ -262,7 +262,8 @@ final class Plugin {
             add_filter('post_class',static function($classes,$class,$post_id){$classes[]='dbs-source-id-'.absint($post_id);return $classes;},10,3);
             return;
         }
-        $frame=isset($_GET['digibl_frame']);$raw=$_GET[$frame?'digibl_frame':'digibl_builder'];
+        $frame=isset($_GET['digibl_frame']);
+        $raw=$frame?(is_string($_GET['digibl_frame'])?sanitize_text_field(wp_unslash($_GET['digibl_frame'])):''):(is_string($_GET['digibl_builder']??null)?sanitize_text_field(wp_unslash($_GET['digibl_builder'])):'');
         $id=is_scalar($raw)?absint($raw):0;$nonce=is_string($_GET['_digibl_nonce']??null)?sanitize_text_field(wp_unslash($_GET['_digibl_nonce'])):'';
         $studio=!$frame && $raw==='studio';
         $allowed=$studio?(PostTypes::can_edit() && wp_verify_nonce($nonce,'digibl_studio')):$this->front_access($id,$nonce);
@@ -357,7 +358,8 @@ final class Plugin {
             clean_post_cache($id);
             if(!$this->can_prepare($id)){return $this->err('start','This page cannot be prepared safely in Digiter Studio.',409);}
             if($this->owned($id)){return $r->get_param('doc')?$this->err('conflict','This page was started by another session. Reopen it before saving.',409):$this->response($this->payload($id));}
-            if($r->get_param('sourceRevision')&&!hash_equals($this->source_revision($id),(string)$r->get_param('sourceRevision'))){return $this->err('conflict','The original page changed. Reopen it before saving.',409);}
+            $source_revision=$r->get_param('sourceRevision');
+            if(null!==$source_revision&&''!==$source_revision&&(!is_string($source_revision)||!hash_equals($this->source_revision($id),$source_revision))){return $this->err('conflict','The original page changed. Reopen it before saving.',409);}
             $doc=Document::clean($r->get_param('doc')?:$this->source_document($id));if(is_wp_error($doc)){return $doc;}
             if(!add_post_meta($id,'_digibl_draft',wp_slash(wp_json_encode(['revision'=>wp_generate_uuid4(),'doc'=>$doc])),true)){return $this->err('storage','The draft could not be started.',500);}
             $token=wp_generate_uuid4();update_post_meta($id,'_digibl_adoption_session',hash('sha256',get_current_user_id().':'.$token));
@@ -371,8 +373,8 @@ final class Plugin {
         return $this->locked($id,function()use($id,$r){
             $env=$this->envelope($id);$kind=$r->get_param('kind')==='adoption'?'adoption':'creation';
             $stored=get_post_meta($id,'_digibl_'.$kind.'_session',true);
-            if(!$stored||!hash_equals($stored,hash('sha256',get_current_user_id().':'.(string)$r->get_param('token')))){return $this->err('session','This page was not created in the current session.',403);}
-            if(!hash_equals($env['revision'],(string)$r->get_param('revision'))||get_post_meta($id,'_digibl_published',true)){return $this->err('conflict','The page changed after this session. It was not discarded.',409);}
+            if(!$stored||!is_string($r->get_param('token'))||!hash_equals($stored,hash('sha256',get_current_user_id().':'.$r->get_param('token')))){return $this->err('session','This page was not created in the current session.',403);}
+            if(!is_string($r->get_param('revision'))||!hash_equals($env['revision'],$r->get_param('revision'))||get_post_meta($id,'_digibl_published',true)){return $this->err('conflict','The page changed after this session. It was not discarded.',409);}
             if('adoption'===$kind){
                 $source=(string)get_post_meta($id,'_digibl_adoption_source_revision',true);
                 if(!$source||!hash_equals($source,$this->source_revision($id))){return $this->err('conflict','The original page changed after Studio opened it. The original content was not touched.',409);}
@@ -412,7 +414,7 @@ final class Plugin {
         $id=$this->request_id($r);$doc=Document::clean($r->get_param('doc'));if(is_wp_error($doc)){return $doc;}
         return $this->locked($id,function()use($id,$r,$doc){
             $old=$this->envelope($id);
-            if(!hash_equals($old['revision'],(string)$r->get_param('revision'))){return $this->err('conflict','This document changed in another editor. Export your work, then reload before saving.',409);}
+            if(!is_string($r->get_param('revision'))||!hash_equals($old['revision'],$r->get_param('revision'))){return $this->err('conflict','This document changed in another editor. Export your work, then reload before saving.',409);}
             $canonicalOld=Document::clean($old['doc']??[]);
             if(!is_wp_error($canonicalOld)&&wp_json_encode($doc)===wp_json_encode($canonicalOld)&&wp_json_encode($old['doc'])===wp_json_encode($canonicalOld)){return $this->response($this->payload($id));}
             if(!$this->remember($id,$old)){return $this->err('history_storage','The previous version could not be stored safely. The draft was not changed. Check database storage and retry.',500);}
@@ -466,7 +468,7 @@ final class Plugin {
         return $this->locked($id,function()use($id,$r,$p){
             $p=get_post($id);$env=$this->envelope($id);
             if(!is_string($r->get_param('sourceRevision'))||!hash_equals($this->source_revision($id),(string)$r->get_param('sourceRevision'))){return $this->err('conflict','The original page changed outside this editor. Reopen it before publishing.',409);}
-            if(!hash_equals($env['revision'],(string)$r->get_param('revision'))){return $this->err('conflict','The saved draft changed. Reload before publishing.',409);}
+            if(!is_string($r->get_param('revision'))||!hash_equals($env['revision'],$r->get_param('revision'))){return $this->err('conflict','The saved draft changed. Reload before publishing.',409);}
             $doc=Document::clean($env['doc']);if(is_wp_error($doc)){return $doc;}
             // 1.2.9: template slot markers are editorial recommendations only.
             // WordPress may publish an untitled or intentionally sparse page; do not block it here.

@@ -31,9 +31,11 @@ final class Diagnostics {
         return ['local'=>($v['local']??true)===true];
     }
     public static function context(): string {
-        if(isset($_GET['digibl_builder'])||isset($_GET['digibl_frame'])||(is_admin()&&($_GET['page']??'')==='digiter-builder'))return 'editor';
-        $uri=is_string($_SERVER['REQUEST_URI']??null)?$_SERVER['REQUEST_URI']:'';
-        return str_contains($uri,'digiter-builder/v1/')||str_contains(is_string($_GET['rest_route']??null)?$_GET['rest_route']:'','digiter-builder/v1/')?'rest':'public';
+        $page=is_string($_GET['page']??null)?sanitize_key(wp_unslash($_GET['page'])):'';
+        if(isset($_GET['digibl_builder'])||isset($_GET['digibl_frame'])||(is_admin()&&$page==='digiter-builder'))return 'editor';
+        $uri=is_string($_SERVER['REQUEST_URI']??null)?sanitize_text_field(wp_unslash($_SERVER['REQUEST_URI'])):'';
+        $route=is_string($_GET['rest_route']??null)?sanitize_text_field(wp_unslash($_GET['rest_route'])):'';
+        return str_contains($uri,'digiter-builder/v1/')||str_contains($route,'digiter-builder/v1/')?'rest':'public';
     }
     public static function component(string $file): string {
         $file=str_replace('\\','/',$file);$root=str_replace('\\','/',WP_CONTENT_DIR).'/';
@@ -142,7 +144,7 @@ final class Diagnostics {
     }
     public static function action(): void {
         if(!current_user_can('manage_options'))wp_die(esc_html(Language::text('Access denied.')),'',['response'=>403]);check_admin_referer('digibl_diagnostics');
-        $op=is_string($_POST['operation']??null)?$_POST['operation']:'';
+        $op=is_string($_POST['operation']??null)?sanitize_key(wp_unslash($_POST['operation'])):'';
         if($op==='export'){nocache_headers();header('Content-Type: application/json; charset=utf-8');header('Content-Disposition: attachment; filename="digiter-builder-diagnostics.json"');wp_send_json(self::preview_report(),200,JSON_PRETTY_PRINT|JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT);}
         $notice='saved';
         if($op==='settings'){

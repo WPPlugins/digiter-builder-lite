@@ -130,7 +130,7 @@ final class Language {
     public static function save_form(): void {
         if (!PostTypes::can_edit()) { wp_die(esc_html(self::text('Access denied.')), '', ['response' => 403]); }
         check_admin_referer('digibl_interface_language');
-        $result = self::save(isset($_POST['mode']) && is_string($_POST['mode']) ? wp_unslash($_POST['mode']) : null);
+        $result = self::save(isset($_POST['mode']) && is_string($_POST['mode']) ? sanitize_text_field(wp_unslash($_POST['mode'])) : null);
         if (is_wp_error($result)) { wp_die(esc_html($result->get_error_message()), '', ['response' => (int) $result->get_error_data()['status']]); }
         wp_safe_redirect(add_query_arg('language_saved', '1', admin_url('admin.php?page=digibl-interface-language')));
         exit;
