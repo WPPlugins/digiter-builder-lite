@@ -4,7 +4,7 @@ Tags: page builder, visual editor, website builder, responsive, templates
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,15 +20,23 @@ Digiter Builder Lite provides 36 content and layout modules and 4 bundled templa
 
 https://www.youtube.com/watch?v=JltbKCmKpp0
 
-Included tools work without payment, a license key, registration or a time limit. Shared styles, reusable components, saved versions and design package import/export are included. AI generation and the commercial updater are not included. Plugin updates use WordPress.org.
+**What you can build with Lite**
 
-**Buy the Full version from WordPress**
+* Start with Technology review, Interview, Photo story or Blank canvas. Arrange sections and columns, then preview the page on desktop, tablet and mobile.
+* Reuse components and shared styles, save design versions and publish drafts when ready. Import and export design packages between compatible Lite sites.
+* All 36 bundled modules and four templates are free without a key, account or time limit. Updates come from WordPress.org. Lite cannot edit layouts with unsupported modules and has no AI generator.
 
-Administrators can open **Full version** under the plugin menu or use **Buy Full version** on the Plugins screen. [Open Digiter Shop](https://digiter.org/shop/?product=digiter-builder-studio), choose Digiter Builder, review the current price and renewal terms, and complete checkout on digiter.org. Recurring plans require a verified Digiter Account. Download the Full ZIP and license from the order or Customer Account. Back up your site, test on staging, deactivate Lite, and install the Full ZIP through Plugins > Add New > Upload Plugin. Activate the license in the Full plugin's License screen.
+**What the separate Full version adds**
 
-Lite and Full use separate storage identifiers. There is no automatic conversion of Lite layouts into the Full edition. Keep your backup and verify existing content on staging before switching.
+* Build a grid of recent posts with the Loop Builder. Design one card and let WordPress fill each copy with a post title, image and other public fields.
+* Choose from 110 module definitions, including forms and WooCommerce modules. Store features require a configured WooCommerce installation.
+* Generate optional AI drafts with your own OpenAI API key. You pay the provider separately for usage. Full requires an active license for editing and includes signed updates.
 
-All Lite features remain free. These are ordinary optional links: Lite makes no new external requests and never downloads or installs premium code. [Full version documentation](https://digiter.org/digiter-shop-documentation/digiter-builder/).
+**Before switching editions**
+
+Lite and Full use separate storage. Installing Full does not convert Lite layouts. Keep a backup, test existing pages on staging and run only one edition at a time. Pages that use Builder need a compatible active edition to display their layouts.
+
+Administrators can open Digiter Builder > Full version for the demo, [Full documentation](https://digiter.org/digiter-shop-documentation/digiter-builder-studio/) and Digiter Shop. Review the terms in the Shop and download the Full ZIP and license after checkout. Deactivate Lite, install the ZIP through Plugins > Add New > Upload Plugin, then activate Full and enter the key under Digiter Builder > License. Lite never downloads or installs Full.
 
 == Installation ==
 1. Back up and test on staging.
@@ -36,7 +44,7 @@ All Lite features remain free. These are ordinary optional links: Lite makes no 
 3. Upload the ZIP through Plugins > Add New > Upload Plugin and activate it.
 4. Open Digiter Builder > Open editor. Create, preview, save and publish a page.
 
-Lite 1.0.2 upgrades earlier Lite storage to its own digibl-prefixed names. Back up your site before upgrading. Lite cannot edit documents using modules outside its catalogue. Do not downgrade advanced commercial layouts to Lite or use Lite as an automatic edition switch. Do not run both editions together.
+When upgrading from Lite versions before 1.0.2, back up your site first. Lite migrates its older storage names to the digibl prefix. Do not use this process to downgrade Full layouts.
 
 == External services and privacy ==
 No license or telemetry request is required for authoring. Optional external operations are:
@@ -64,6 +72,9 @@ Original PHP and JavaScript sources are included. Third-party notices are in doc
 2. The four bundled Lite templates displayed in the visual editor. No license is required.
 
 == Changelog ==
+
+= 1.0.7 =
+* Compare the 36 free modules and four templates with Builder Studio and learn how to switch editors safely.
 
 = 1.0.6 =
 * Reject malformed revision and session tokens without PHP warnings; keep saved content unchanged.

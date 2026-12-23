@@ -73,7 +73,7 @@ final class AudioLibrary {
             }
             $writable = $this->writable($location['path']);
             return ['packs'=>$packs,'canInstall'=>$engine !== '' && $writable,'diagnostics'=>[
-                'version'=>defined('DIGIBL_VERSION') ? DIGIBL_VERSION : '1.6.1','archiveReader'=>$engine,'phpZip'=>class_exists('ZipArchive'),
+                'version'=>defined('DIGIBL_VERSION') ? DIGIBL_VERSION : '1.0.7','archiveReader'=>$engine,'phpZip'=>class_exists('ZipArchive'),
                 'uploadsWritable'=>$writable,'maxUploadBytes'=>min(self::LIMIT_ZIP, (int)wp_max_upload_size()),
                 'externalHttpRestricted'=>defined('WP_HTTP_BLOCK_EXTERNAL') && WP_HTTP_BLOCK_EXTERNAL,
             ]];

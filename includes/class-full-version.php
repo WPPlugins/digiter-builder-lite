@@ -1,5 +1,5 @@
 <?php
-/** Optional Full version purchase instructions. @package DIGIBL_Full_Version */
+/** Optional edition comparison and installation instructions. @package DIGIBL_Full_Version */
 defined( 'ABSPATH' ) || exit;
 final class DIGIBL_Full_Version {
     public static function boot() {
@@ -12,27 +12,54 @@ final class DIGIBL_Full_Version {
     public static function links( $links ) {
         if ( current_user_can( 'manage_options' ) ) {
             $links[] = '<a href="https://digiter.org/shop/?product=digiter-builder-studio" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Buy Full version', 'digiter-builder-lite' ) . '</a>';
-            $links[] = '<a href="' . esc_url( admin_url( 'admin.php?page=digiter-builder-lite-full-version' ) ) . '">' . esc_html__( 'Full version instructions', 'digiter-builder-lite' ) . '</a>';
+            $links[] = '<a href="' . esc_url( admin_url( 'admin.php?page=digiter-builder-lite-full-version' ) ) . '">' . esc_html__( 'Compare Lite and Full', 'digiter-builder-lite' ) . '</a>';
         }
         return $links;
     }
     public static function panel() {
         if ( ! current_user_can( 'manage_options' ) ) { return; }
-        echo '<p><a class="button" href="https://digiter.org/shop/?product=digiter-builder-studio" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Buy Full version', 'digiter-builder-lite' ) . '</a> <a href="' . esc_url( admin_url( 'admin.php?page=digiter-builder-lite-full-version' ) ) . '">' . esc_html__( 'Purchase and installation instructions', 'digiter-builder-lite' ) . '</a></p>';
+        echo '<p><a class="button" href="https://digiter.org/shop/?product=digiter-builder-studio" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Buy Full version', 'digiter-builder-lite' ) . '</a> <a href="' . esc_url( admin_url( 'admin.php?page=digiter-builder-lite-full-version' ) ) . '">' . esc_html__( 'Compare Lite and Full', 'digiter-builder-lite' ) . '</a></p>';
     }
     public static function page() {
         if ( ! current_user_can( 'manage_options' ) ) { return; }
         ?>
-        <div class="wrap"><h1><?php esc_html_e( 'Digiter Builder — Full version', 'digiter-builder-lite' ); ?></h1>
-        <p><?php esc_html_e( 'All features included in Lite remain free. The Full version is a separate optional product purchased from Digiter.', 'digiter-builder-lite' ); ?></p>
-        <p><a class="button button-primary" href="https://digiter.org/shop/?product=digiter-builder-studio" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Buy Full version', 'digiter-builder-lite' ); ?></a></p>
-        <ol><li><?php esc_html_e( 'Open the Digiter shop and choose Digiter Builder. Select a license and review the current price, renewal terms and included features. Recurring plans require a verified Digiter Account.', 'digiter-builder-lite' ); ?></li>
-        <li><?php esc_html_e( 'Complete checkout on digiter.org. Download the Full ZIP and license from your order or Digiter Customer Account.', 'digiter-builder-lite' ); ?></li>
-        <li><?php esc_html_e( 'Back up your site and test the Full version on staging. Deactivate Lite, open Plugins → Add New → Upload Plugin, select the Full ZIP, then install and activate it.', 'digiter-builder-lite' ); ?></li>
-        <li><?php esc_html_e( 'Open the Full plugin’s License screen, enter your license and follow its documentation. The Lite plugin does not download or install the Full version automatically.', 'digiter-builder-lite' ); ?></li></ol>
-        <p><?php esc_html_e( 'Lite and Full use separate storage identifiers. There is no automatic conversion of Lite layouts into the Full edition. Keep your backup and verify existing content on staging before switching.', 'digiter-builder-lite' ); ?></p>
-        <p><a href="https://digiter.org/digiter-shop-documentation/digiter-builder/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Full version documentation', 'digiter-builder-lite' ); ?></a></p>
-        <p><?php esc_html_e( 'Opening the shop is optional. No checkout, tracking, license checks or remote software installation are added to Lite.', 'digiter-builder-lite' ); ?></p></div>
+        <div class="wrap">
+            <h1><?php esc_html_e( 'Digiter Builder — Lite and Full', 'digiter-builder-lite' ); ?></h1>
+            <p><?php esc_html_e( 'Lite is free without a license or time limit. Full is a separate, optional plugin.', 'digiter-builder-lite' ); ?></p>
+            <table class="widefat striped">
+                <thead><tr>
+                    <th scope="col"><strong><?php esc_html_e( 'Lite for responsive pages', 'digiter-builder-lite' ); ?></strong></th>
+                    <th scope="col"><strong><?php esc_html_e( 'Full for dynamic content', 'digiter-builder-lite' ); ?></strong></th>
+                </tr></thead>
+                <tbody>
+                    <tr>
+                        <td><?php esc_html_e( 'Build with 36 modules and four templates. Preview desktop, tablet and mobile layouts.', 'digiter-builder-lite' ); ?></td>
+                        <td><?php esc_html_e( 'Choose from 110 module definitions, including forms and commerce tools. Store modules require a configured WooCommerce installation.', 'digiter-builder-lite' ); ?></td>
+                    </tr>
+                    <tr>
+                        <td><?php esc_html_e( 'Reuse components and shared styles, save versions and import or export compatible design packages.', 'digiter-builder-lite' ); ?></td>
+                        <td><?php esc_html_e( 'Design one card in the Loop Builder to display a grid of posts. Each card can show a different title, image and other public fields.', 'digiter-builder-lite' ); ?></td>
+                    </tr>
+                    <tr>
+                        <td><?php esc_html_e( 'Save drafts and choose when to publish. Lite has no AI generator. Updates come from WordPress.org.', 'digiter-builder-lite' ); ?></td>
+                        <td><?php esc_html_e( 'Draft pages with optional AI using your own OpenAI API key. Provider charges are separate. An active license covers editing and signed updates.', 'digiter-builder-lite' ); ?></td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2><?php esc_html_e( 'Before switching editions', 'digiter-builder-lite' ); ?></h2>
+            <p><?php esc_html_e( 'Run only one edition at a time. Lite and Full use separate storage. Full does not convert Lite layouts automatically, and Lite cannot edit layouts with unsupported modules. Check existing pages on staging before switching.', 'digiter-builder-lite' ); ?></p>
+            <h2><?php esc_html_e( 'Getting the Full version', 'digiter-builder-lite' ); ?></h2>
+            <p>
+                <a class="button" href="https://digiter.org/demo/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Full demo simulation', 'digiter-builder-lite' ); ?></a>
+                <a class="button" href="https://digiter.org/digiter-shop-documentation/digiter-builder-studio/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Full documentation', 'digiter-builder-lite' ); ?></a>
+                <a class="button" href="https://digiter.org/shop/?product=digiter-builder-studio" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Digiter Shop', 'digiter-builder-lite' ); ?></a>
+            </p>
+            <ol>
+                <li><?php esc_html_e( 'Review the price and renewal terms in Digiter Shop. Recurring plans require a verified Digiter Account. After checkout, download the Full ZIP and license from your order or Customer Account.', 'digiter-builder-lite' ); ?></li>
+                <li><?php esc_html_e( 'Back up your site. On staging, deactivate Lite and install the Full ZIP through Plugins → Add New → Upload Plugin. Activate Full and enter your key under Digiter Builder → License.', 'digiter-builder-lite' ); ?></li>
+            </ol>
+            <p class="description"><?php esc_html_e( 'Opening these links is optional. Lite does not add tracking, process purchases or install Full.', 'digiter-builder-lite' ); ?></p>
+        </div>
         <?php
     }
 }
